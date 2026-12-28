@@ -1,0 +1,36 @@
+// ===================== 5. JUEGOS =====================
+let J = null;                                     // estado del juego abierto
+const vJuegos = () => `<h2>Juegos</h2><div class="li">${[['trivia', 'Trivia bíblica', 'Diez preguntas'], ['quien', '¿Quién soy?', 'Adivina con pistas'], ['memorama', 'Memorama', 'Une al personaje con su historia'], ['ordena', 'Ordena el versículo', 'Pon las palabras en su lugar'], ['sopa', 'Sopa de letras', 'Encuentra los nombres']].map(([k, t, s]) => `<button data-a="juega" data-i="${k}"><span><b>${t}</b>${s}</span></button>`).join('')}</div>`;
+const barra = (i, n) => `<div class="ba"><i style="width:${i / n * 100}%"></i></div>`;
+const fin = (t, x) => `<div class="ca" style="text-align:center;margin-top:24px"><h2>${t}</h2><p>${x}</p></div><div class="fi"><button class="b" data-a="juega" data-i="${J.k}">Jugar otra vez</button><button class="b w" data-a="cambia" data-i="juegos">Otros juegos</button></div>`;
+
+const PREPARA = {
+  trivia: () => ({ q: revuelve([...TRIVIA, ...HISTORIAS.flatMap(h => h.p)]).slice(0, 10) }),
+  quien: () => ({ q: revuelve(QUIEN).slice(0, 6).map(([n, ...p]) => [n, p, revuelve([n, ...revuelve(QUIEN.map(x => x[0]).filter(x => x !== n)).slice(0, 3)])]), pi: 1 }),
+  memorama: () => ({ c: revuelve(revuelve(PARES).slice(0, 8).flatMap(([a, b], i) => [{ t: a, i }, { t: b, i }])), ab: [], mov: 0 }),
+  ordena: i => { const r = i ?? revuelve(MEMORIZAR.filter(x => cita(x).split(' ').length < 26))[0], w = cita(r).split(' '); return { r, w, b: revuelve(w.map((x, i) => ({ x, i }))), p: [] }; },
+  sopa: () => { const [t, pl] = SOPAS[azar(SOPAS.length)], n = 10; for (;;) { const g = Array(n * n).fill(''); let bien = true; for (const p of [...pl].sort((a, b) => b.length - a.length)) { let ok = false; for (let k = 0; k < 300 && !ok; k++) { const [dx, dy] = [[1, 0], [0, 1], [1, 1], [1, -1]][azar(4)], x = azar(n), y = azar(n), z = [...p].map((_, i) => [x + dx * i, y + dy * i]); if (z.every(([a, b], i) => a >= 0 && b >= 0 && a < n && b < n && (!g[b * n + a] || g[b * n + a] === p[i]))) { z.forEach(([a, b], i) => g[b * n + a] = p[i]); ok = true; } } if (!ok) bien = false; } if (bien) return { t, pl, n, g: g.map(x => x || 'ABCDEFGHIJLMNOPRSTUVZ'[azar(21)]), ya: [], cel: [], ini: null }; } }
+};
+const nuevoJuego = (k, dato) => { J = { k, i: 0, pts: 0, res: null, ...PREPARA[k](dato) }; if (J.q && k !== 'quien') J.q = J.q.map(([q, o]) => [q, o[0], revuelve(o)]); };
+const opciones = (o, bien) => `<div class="op">${o.map(x => `<button data-a="resp" data-i="${esc(x)}"${J.res ? ' disabled' : ''} class="${J.res ? (x === bien ? 'si' : x === J.res ? 'no' : '') : ''}">${esc(x)}</button>`).join('')}</div>${J.res ? `<p role="status" style="margin-top:14px;font-weight:700">${J.res === bien ? '¡Muy bien!' : 'La respuesta es ' + esc(bien) + '.'}</p><div class="fi"><button class="b" data-a="sig">Siguiente</button></div>` : ''}`;
+const vJuego = () => {
+  if (!J) return vJuegos();
+  if (J.q && J.i >= J.q.length) return fin(J.pts === J.q.length ? '¡Todas correctas!' : 'Terminaste', J.k === 'quien' ? `Hiciste ${J.pts} de ${J.q.length * 3} puntos.` : `Acertaste ${J.pts} de ${J.q.length}.`);
+  if (J.k === 'trivia') { const [q, b, o] = J.q[J.i]; return `<p class="s">Pregunta ${J.i + 1} de ${J.q.length}</p>${barra(J.i, J.q.length)}<h2 style="margin-top:20px">${esc(q)}</h2>${opciones(o, b)}`; }
+  if (J.k === 'quien') { const [n, p, o] = J.q[J.i]; return `<p class="s">Personaje ${J.i + 1} de ${J.q.length}. Con menos pistas ganas más puntos.</p>${barra(J.i, J.q.length)}<h2 style="margin-top:20px">¿Quién soy?</h2>${p.slice(0, J.pi).map(x => `<div class="ca"><p>${esc(x)}</p></div>`).join('')}${!J.res && J.pi < 3 ? '<div class="fi"><button class="b w" data-a="pista">Otra pista</button></div>' : ''}${opciones(o, n)}`; }
+  if (J.k === 'memorama') { if (J.c.every(c => c.ok)) return fin('¡Lo lograste!', `Terminaste en ${J.mov} intentos.`); return `<p class="s">Une a cada personaje con su historia. Intentos: ${J.mov}</p><div class="me">${J.c.map((c, i) => { const v = c.ok || J.ab.includes(i); return `<button data-a="carta" data-i="${i}" class="${c.ok ? 'ok' : v ? 'ab' : ''}" aria-label="${v ? esc(c.t) : 'Carta tapada'}">${v ? esc(c.t) : '?'}</button>`; }).join('')}</div>`; }
+  if (J.k === 'ordena') { const ok = J.p.length === J.w.length, bien = ok && J.p.every((z, i) => z.x === J.w[i]); if (bien) return fin('¡Muy bien!', esc(cita(J.r)) + ' (' + esc(J.r) + ')'); return `<h2>${esc(J.r)}</h2><p class="s">Toca las palabras en orden. Toca una de arriba para quitarla.</p><div class="pal res">${J.p.map((z, i) => `<button data-a="quitaP" data-i="${i}">${esc(z.x)}</button>`).join('')}</div>${ok ? '<p class="mal" style="margin-top:10px" role="status">Todavía no. Quita las que no van y prueba otra vez.</p>' : ''}<div class="pal">${J.b.filter(z => !J.p.includes(z)).map(z => `<button data-a="ponP" data-i="${z.i}">${esc(z.x)}</button>`).join('')}</div><div class="fi"><button class="b w" data-a="ayudaP">Ayuda</button></div>`; }
+  if (J.ya.length === J.pl.length) return fin('¡Las encontraste todas!', esc(J.t));
+  return `<h2>${esc(J.t)}</h2><p class="s">Toca la primera y la última letra de cada palabra.</p><div class="so">${J.g.map((x, i) => `<button data-a="letraS" data-i="${i}" class="${J.ini === i ? 'ini' : J.cel.includes(i) ? 'ok' : ''}">${x}</button>`).join('')}</div><div class="lt">${J.pl.map(p => `<span class="${J.ya.includes(p) ? 'ok' : ''}">${p}</span>`).join('')}</div>`;
+};
+const JUEGA = {
+  juega(k) { nuevoJuego(k); vista.v === 'juego' ? pinta() : ir('juego'); },
+  preguntas(i) { nuevoJuego('trivia'); J.q = HISTORIAS[i].p.map(([q, o]) => [q, o[0], revuelve(o)]); S.lec['h' + i] = 1; save(); ir('juego'); },
+  ordenaEste(i) { nuevoJuego('ordena', MEMORIZAR[i]); ir('juego'); },
+  resp(x) { if (J.res) return; J.res = x; const b = J.k === 'quien' ? J.q[J.i][0] : J.q[J.i][1]; if (x === b) J.pts += J.k === 'quien' ? 4 - J.pi : 1; pinta(true); },
+  sig() { J.i++; J.res = null; J.pi = 1; pinta(); }, pista() { J.pi++; pinta(true); },
+  carta(i) { i = +i; const c = J.c[i]; if (c.ok || J.ab.includes(i) || J.ab.length > 1) return; J.ab.push(i); if (J.ab.length === 2) { J.mov++; const [a, b] = J.ab.map(k => J.c[k]), yo = J; if (a.i === b.i) { a.ok = b.ok = 1; J.ab = []; } else setTimeout(() => { yo.ab = []; if (J === yo && vista.v === 'juego') pinta(true); }, 1100); } pinta(true); },
+  ponP(i) { J.p.push(J.b.find(z => z.i === +i)); pinta(true); }, quitaP(i) { J.p.splice(+i, 1); pinta(true); },
+  ayudaP() { let n = 0; while (n < J.p.length && J.p[n].x === J.w[n]) n++; J.p = J.p.slice(0, n); const z = J.b.find(q => q.x === J.w[n] && !J.p.includes(q)); if (z) J.p.push(z); pinta(true); },
+  letraS(i) { i = +i; if (J.ini === null) { J.ini = i; return pinta(true); } const n = J.n, a = J.ini, [x, y, u, v] = [a % n, a / n | 0, i % n, i / n | 0], dx = Math.sign(u - x), dy = Math.sign(v - y), l = Math.max(Math.abs(u - x), Math.abs(v - y)); J.ini = null; if (l && (x === u || y === v || Math.abs(u - x) === Math.abs(v - y))) { const c = Array.from({ length: l + 1 }, (_, k) => (y + dy * k) * n + x + dx * k), w = c.map(k => J.g[k]).join(''), p = J.pl.find(z => z === w || z === [...w].reverse().join('')); if (p && !J.ya.includes(p)) { J.ya.push(p); J.cel.push(...c); } } pinta(true); }
+};
