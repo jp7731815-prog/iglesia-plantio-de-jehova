@@ -4198,7 +4198,7 @@ const IC = { inicio: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', biblia: '<path 
 const ico = i => `<svg viewBox="0 0 24 24" aria-hidden="true">${IC[i]}</svg>`;
 const TABS = [['inicio', 'Inicio'], ['biblia', 'Biblia'], ['oracion', 'Oración'], ['aprender', 'Aprender'], ['avisos', 'Avisos']];
 const TIPOS = { aviso: 'Aviso', evento: 'Evento', cadena: 'Cadena de oración', devocional: 'Devocional', leccion: 'Lección', canto: 'Canto' };
-const REUNIONES = [[3, 'Miércoles', '18:00', '20:00', 'Oración y estudio de la Palabra'], [0, 'Domingo', '10:00', '11:30', 'Reunión principal']];
+const REUNIONES = [[3, 'Miércoles', '18:00', '20:00', 'Oración y estudio de la Palabra'], [0, 'Domingo', '10:00', '12:00', 'Reunión principal']];
 const CAMPO = (() => { let g = '<path d="M0 34Q150 8 330 26T720 20V90H0Z" fill="#4d8238"/><path d="M0 42Q200 30 720 38V90H0Z" fill="#2f6b2a"/>'; const ar = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-3 2V-16H3V2Z" fill="#8a6236"/><circle cy="-27" r="18" fill="#3f7d2c"/><circle cx="-5" cy="-32" r="11" fill="#74a845"/><g fill="#e3d65c"><circle cx="7" cy="-24" r="2.600"/><circle cx="-8" cy="-21" r="2.600"/></g></g>`; for (const [y, s, k] of [[48, .36, 40], [62, .58, 62], [88, .95, 96]]) for (let i = -8; i < 8; i++) g += ar(360 + (i + .5) * k, y, s); return `<svg class="cp" viewBox="0 0 720 90" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${g}</svg>`; })();
 
 const verso = r => `<div class="ve"><p style="margin:0">${esc(cita(r))}</p><button data-a="abreRef" data-i="${esc(r)}">${esc(r)}</button></div>`;
