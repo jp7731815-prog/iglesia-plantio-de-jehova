@@ -7,3 +7,9 @@ Para cambiar horarios, videos o estudios, edita `index.html` y busca **LO QUE PU
 La dirección y el correo están escritos más arriba, en el mismo archivo. El teléfono aparece en varios lugares: cámbialo en todos.
 
 La app está en su propio repositorio: [app-iglesia-plantio](https://github.com/jp7731815-prog/app-iglesia-plantio).
+
+## Versión para iPhone
+
+La carpeta `app/` es la misma app, abierta como página: https://jp7731815-prog.github.io/iglesia-plantio-de-jehova/app/
+
+No se edita a mano. Cada dos horas se copia sola la última versión de la app de Android. Para no esperar: Actions > Versión para iPhone > Run workflow.

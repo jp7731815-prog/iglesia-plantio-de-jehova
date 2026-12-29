@@ -1,0 +1,29 @@
+name: Versión para iPhone
+# Copia aquí la última versión publicada de la app de Android
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: app-web
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la última app
+        run: |
+          curl -fsSL --retry 3 -o /tmp/pantalla.html https://github.com/jp7731815-prog/app-iglesia-plantio/releases/latest/download/index.html
+          curl -fsSL --retry 3 -o /tmp/biblia.json https://raw.githubusercontent.com/jp7731815-prog/app-iglesia-plantio/main/pantalla/biblia.json
+          python3 -c "import json; assert len(json.load(open('/tmp/biblia.json'))['libros']) == 66"
+          python3 app/armar.py /tmp/pantalla.html /tmp/biblia.json
+      - name: Guardar si cambió
+        run: |
+          git add app
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Versión para iPhone al día"
+          git push
