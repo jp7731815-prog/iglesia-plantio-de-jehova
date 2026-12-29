@@ -50,6 +50,20 @@ dialog{width:min(94vw,540px);max-height:90vh;border:0;border-radius:20px;padding
 .tec{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:14px}.tec button{min-height:46px;border:0;border-radius:10px;background:var(--soft);font-weight:700;padding:0}.tec .si{background:#2f6b2a;color:#fff}.tec .no{opacity:.35}
 .yao{margin:14px 0 0;padding-left:26px;font-weight:600}.yao li{margin-top:5px}
 @media(prefers-reduced-motion:no-preference){.me button,.op button{transition:background .2s}}
+/* ===== Historias para niños ===== */
+.nk{display:block;width:100%;stroke:#3b2b2b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;fill:none}.nk .f,.nk .x{stroke:none}.nk .r{opacity:.4}.nk .luz{opacity:.45}.nk .l{fill:none}.nk .cl{stroke:#f3d9c4}.nk.col .cl{stroke:#1c1c1c}.nes .nk{stroke:var(--gris)}.nk .gr{stroke-width:7;stroke:#a5703f}.nk .g{stroke:#cfe6f5}
+.nlam{border-radius:20px;overflow:hidden;background:var(--soft)}
+.ntot{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;background:#12382a;color:#fff;border-radius:20px;padding:16px;margin-top:14px}.ntot b{font:700 34px/1 Poppins,sans-serif;color:var(--gold)}.ntot .ba{background:#ffffff2e}
+.ngr{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px;margin-top:18px}.ngr button{border:0;padding:0 0 12px;background:var(--soft);border-radius:18px;overflow:hidden;text-align:left;font:700 17px/1.2 Poppins,sans-serif;display:flex;flex-direction:column;gap:9px}.ngr button>span{padding:0 12px}.ngr .nes{margin-top:auto}
+.nes{display:flex;gap:3px}.nes svg{width:24px;height:24px}.nes.g{justify-content:center;gap:8px;margin:16px 0}.nes.g svg{width:52px;height:52px}
+.npun{display:flex;justify-content:center;gap:8px;margin:14px 0 0}.npun i{width:10px;height:10px;border-radius:9px;background:var(--line)}.npun .a{width:26px;background:var(--leaf)}
+.ntx{font-size:max(21px,var(--tam));line-height:1.55;margin-top:16px;text-wrap:pretty}
+.nban{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;width:100%;border:0;background:#12382a;color:#fff;border-radius:20px;padding:12px;margin:16px 0 4px;text-align:left}.nban b{display:block;font:700 20px/1.2 Poppins,sans-serif}.nban span span{color:var(--gold)}.nban .nlam{border-radius:12px}
+.npal{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;margin-top:14px}.npal button{aspect-ratio:1;border-radius:50%;border:2px solid var(--line);padding:0}.npal [aria-pressed=true]{outline:4px solid var(--leaf);outline-offset:1px}
+.col{background:#fff;stroke-width:2.200;touch-action:manipulation}.col :is(path,circle,ellipse,rect){fill:#fff;stroke:#1c1c1c;cursor:pointer}.col .f{stroke:none}.col .n{fill:#1c1c1c;pointer-events:none}.col .l{fill:none;pointer-events:none}.col .x{display:none}.col .gr{stroke-width:3}
+@keyframes nFlota{50%{transform:translateY(-6px)}}@keyframes nOla{to{transform:translateX(40px)}}@keyframes nOlb{to{transform:translateX(-40px)}}@keyframes nBarco{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) translateY(-5px)}}@keyframes nBarc2{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) translateY(-10px)}}@keyframes nNube{50%{transform:translateX(16px)}}@keyframes nGira{to{transform:rotate(360deg)}}@keyframes nBri{50%{opacity:.35}}@keyframes nBrin{0%,60%,100%{transform:none}30%{transform:translateY(-9px)}}@keyframes nCola{50%{transform:rotate(9deg)}}@keyframes nMece{0%,100%{transform:rotate(-1.500deg)}50%{transform:rotate(1.500deg)}}@keyframes nLate{50%{transform:scale(1.080)}}@keyframes nLlu{from{transform:translate(8px,-24px)}to{transform:translate(-8px,24px)}}@keyframes nParp{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}@keyframes nAla{50%{transform:scaleY(.4)}}@keyframes nNada{50%{transform:translateX(12px)}}@keyframes nAnda{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) translateY(-3px)}}@keyframes nTie{50%{transform:translateX(1.500px)}}@keyframes nSale{from{transform:scale(0) rotate(-90deg)}}
+@media(prefers-reduced-motion:no-preference){.nk:not(.col):not(.q) :is(.flota,.ola0,.ola1,.barco,.barco2,.nube,.gira,.gira2,.bri,.brinca,.cola,.mece,.late,.llu,.parp,.ala,.nada,.anda,.tiembla){transform-box:fill-box;transform-origin:50% 100%;animation:nFlota 3s ease-in-out infinite}
+.nk:not(.col):not(.q) .ola0{animation:nOla 3s linear infinite}.nk:not(.col):not(.q) .ola1{animation:nOlb 4s linear infinite}.nk:not(.col):not(.q) .barco{animation-name:nBarco;animation-duration:4s}.nk:not(.col):not(.q) .barco2{animation-name:nBarc2;animation-duration:2.200s}.nk:not(.col):not(.q) .nube{animation-name:nNube;animation-duration:12s}.nk:not(.col):not(.q) .gira{transform-origin:50% 50%;animation:nGira 24s linear infinite}.nk:not(.col):not(.q) .gira2{transform-origin:0 0;animation:nGira 1s linear infinite;transform-box:view-box}.nk:not(.col):not(.q) .bri{animation-name:nBri;animation-duration:2.500s}.nk:not(.col):not(.q) .brinca{animation-name:nBrin;animation-duration:1.600s}.nk:not(.col):not(.q) .cola{transform-origin:100% 100%;animation-name:nCola;animation-duration:2s}.nk:not(.col):not(.q) .mece{animation-name:nMece}.nk:not(.col):not(.q) .late{transform-origin:50% 50%;animation-name:nLate}.nk:not(.col):not(.q) .llu{animation:nLlu .5s linear infinite}.nk:not(.col):not(.q) .parp{transform-origin:50% 50%;animation-name:nParp;animation-duration:4s}.nk:not(.col):not(.q) .ala{animation-name:nAla;animation-duration:.8s}.nk:not(.col):not(.q) .nada{animation-name:nNada}.nk:not(.col):not(.q) .anda{animation-name:nAnda;animation-duration:1.200s}.nk:not(.col):not(.q) .tiembla{animation-name:nTie;animation-duration:.2s}.nsale svg{animation:nSale .5s backwards}.nsale svg:nth-child(2){animation-delay:.15s}.nsale svg:nth-child(3){animation-delay:.3s}.nsale svg:nth-child(4){animation-delay:.45s}}
 </style><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icono-180.png"><link rel="icon" href="icono-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Plantío"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#12382a">
 <style>header{padding-top:calc(9px + env(safe-area-inset-top))}.cap{top:calc(64px + env(safe-area-inset-top))}</style>
@@ -1811,6 +1825,287 @@ Pablo le enseñó a Timoteo, Timoteo a otros, y ellos a otros más.
 Sigue a Cristo, y otros podrán seguir tu ejemplo.
 ?¿Quién caminó contigo cuando empezaste?
 ?¿Con quién vas a empezar tú?`]
+];
+
+// ---- ninos-dibujos.js
+// ===================== DIBUJOS PARA NIÑOS =====================
+// Cada dibujo se arma con piezas. La clase "x" se esconde al colorear, "n" siempre es negra, "l" es solo línea y "f" es fondo.
+const DIB = (() => {
+  const g = (x, y, s, h, f = 1) => `<g transform="translate(${x} ${y}) scale(${s * f} ${s})">${h}</g>`;
+  const an = (c, h, d = 0) => `<g class="${c}"${d ? ` style="animation-delay:-${d}s"` : ''}>${h}</g>`;
+  const p = (d, f, c = '') => `<path d="${d}" fill="${f}"${c ? ` class="${c}"` : ''}/>`;
+  const c = (x, y, r, f, k = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${k ? ` class="${k}"` : ''}/>`;
+  const e = (x, y, a, b, f, k = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"${k ? ` class="${k}"` : ''}/>`;
+  const r = (x, y, w, h, f, k = '', q = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}"${k ? ` class="${k}"` : ''}/>`;
+  const PIEL = '#d99b6c', PELO = '#4a2c1d';
+
+  // ---- Personas. Los pies van en (x, y) y miden unos 115 de alto
+  const BR = { abajo: [16, -16], arriba: [150, -150], reza: [-42, 42], lado: [16, -80], alto: [16, -140], abre: [70, -70] };
+  const per = (x, y, s = 1, o = {}) => {
+    const { ropa = '#3f7fbf', faja = '#f2c14e', piel = PIEL, pelo = PELO, barba, largo, tela, rayas, br = 'abajo', cara = 'feliz', f = 1, corona, alas, casco, an: ani = '', mano = '' } = o, [a, b] = BR[br];
+    const brazo = (l, t, m = '') => `<g transform="translate(${l * 15} -60) rotate(${t})">${c(0, 34, 6.5, piel)}${p('M-7 -2Q-11 20 -9 31L9 31Q10 20 7 -2Z', ropa)}${m}</g>`;
+    const ojos = cara === 'duerme' ? p('M-12 -88Q-8 -84 -4 -88M4 -88Q8 -84 12 -88', 'none', 'l') : `<g class="parp">${c(-8, -88, 3, '#222', 'n')}${c(8, -88, 3, '#222', 'n')}</g>`;
+    const boca = { feliz: 'M-6 -78Q0 -71 6 -78', triste: 'M-6 -74Q0 -80 6 -74', duerme: 'M-4 -77Q0 -74 4 -77', serio: 'M-5 -76L5 -76' }[cara];
+    const frente = br === 'reza', bz = brazo(-1, a) + brazo(1, b, mano);
+    return g(x, y, s, an(ani, (alas ? p('M-10 -58C-50 -100 -62 -60 -50 -24C-36 -30 -20 -36 -10 -40Z', '#fff') + p('M10 -58C50 -100 62 -60 50 -24C36 -30 20 -36 10 -40Z', '#fff') : '')
+      + (largo ? p('M-25 -92C-34 -60 -28 -50 -20 -46L20 -46C28 -50 34 -60 25 -92Z', pelo) : '') + (tela ? p('M-27 -94C-30 -126 30 -126 27 -94L31 -54Q0 -44 -31 -54Z', tela) : '')
+      + e(-11, -1, 10, 5, piel) + e(11, -1, 10, 5, piel) + (frente ? '' : bz)
+      + p('M-16 -67C-23 -40 -27 -20 -28 -5Q0 3 28 -5C27 -20 23 -40 16 -67Z', ropa)
+      + (rayas ? rayas.map((k, i) => { const q = -56 + i * 12, w = 18 + i * 2.2; return p(`M${-w} ${q}Q0 ${q + 6} ${w} ${q}L${w + 1.2} ${q + 6}Q0 ${q + 12} ${-w - 1.2} ${q + 6}Z`, k); }).join('') : p('M-21 -39Q0 -33 21 -39L22 -32Q0 -26 -22 -32Z', faja))
+      + (frente ? bz : '') + c(-23, -86, 4.500, piel) + c(23, -86, 4.500, piel) + c(0, -88, 23, piel)
+      + (barba ? p('M-22 -86C-25 -50 25 -50 22 -86C15 -78 9 -83 0 -83C-9 -83 -15 -78 -22 -86Z', barba) : '')
+      + (tela ? p('M-24 -92C-25 -120 25 -120 24 -92C14 -101 -14 -101 -24 -92Z', tela) : casco ? p('M-25 -92C-27 -124 27 -124 25 -92L18 -92L18 -98L-18 -98L-18 -92Z', casco) + p('M-3 -116Q0 -134 14 -130Q8 -122 4 -116Z', '#c8412f') : p('M-24 -88C-28 -120 28 -120 24 -88C18 -102 4 -104 -4 -101C-14 -100 -20 -96 -24 -88Z', pelo))
+      + (corona ? p('M-18 -106L-20 -126L-9 -116L0 -129L9 -116L20 -126L18 -106Z', '#f2c14e') : '') + (alas ? `<ellipse cx="0" cy="-122" rx="16" ry="4.500" class="l" style="stroke:#e0a92e;stroke-width:3"/>` : '')
+      + ojos + (barba ? '' : c(-14, -80, 4, '#e8705a', 'x r') + c(14, -80, 4, '#e8705a', 'x r')) + p(boca, 'none', barba && barba !== '#e9e4da' ? 'l cl' : 'l')), f);
+  };
+  const cayado = `<g transform="translate(0 34) rotate(84)">${p('M-3 30L-3 -48C-3 -66 20 -66 20 -50L14 -50C14 -58 3 -58 3 -48L3 30Z', '#8a5a34')}</g>`;
+  const bebe = (x, y, s = 1, m = '#fff') => g(x, y, s, p('M-34 8C-36 -16 26 -20 36 2C38 16 -28 20 -34 8Z', m) + p('M-6 -10Q2 2 -6 15M12 -9Q20 2 12 13', 'none', 'l') + c(-28, -4, 15, PIEL) + p('M-41 -10C-38 -26 -18 -26 -15 -10C-22 -16 -34 -16 -41 -10Z', PELO) + p('M-36 -3Q-33 0 -30 -3M-25 -3Q-22 0 -19 -3M-31 4Q-28 7 -25 4', 'none', 'l'));
+
+  // ---- Animales
+  const oveja = (x, y, s = 1, f = 1, a = 'mece') => g(x, y, s, an(a, r(-20, -14, 7, 15, '#6b5648', '', 2) + r(12, -14, 7, 15, '#6b5648', '', 2) + p('M-26 -14C-40 -16 -38 -32 -28 -33C-28 -46 -10 -50 -3 -43C6 -52 24 -48 25 -36C38 -34 38 -16 26 -14C20 -4 6 -6 1 -10C-6 -4 -22 -4 -26 -14Z', '#fffaf0') + e(30, -36, 12, 14, '#8a7262') + e(18, -42, 7, 4, '#8a7262') + e(42, -42, 7, 4, '#8a7262') + p('M20 -46C20 -58 40 -58 40 -46C34 -43 26 -43 20 -46Z', '#fffaf0') + c(26, -37, 2.2, '#222', 'n') + c(34, -37, 2.2, '#222', 'n') + p('M27 -29Q30 -26 33 -29', 'none', 'l')), f);
+  const leon = (x, y, s = 1, f = 1, d) => g(x, y, s, an('cola', p('M-46 -16C-70 -20 -66 -44 -58 -46L-54 -42C-60 -36 -58 -26 -44 -24Z', '#e2a03f') + e(-57, -47, 8, 7, '#9a5320')) + e(-10, -18, 42, 20, '#e2a03f') + r(12, -10, 28, 11, '#e2a03f', '', 5) + r(-42, -8, 24, 9, '#e2a03f', '', 4) + p('M22 -78C34 -86 46 -78 50 -68C62 -64 64 -48 58 -40C60 -26 46 -16 36 -18C26 -10 10 -14 6 -24C-6 -28 -8 -44 -2 -52C-4 -66 10 -78 22 -78Z', '#9a5320') + c(12, -62, 6, '#e2a03f') + c(44, -62, 6, '#e2a03f') + c(28, -46, 20, '#efb65a') + (d ? p('M17 -49Q21 -45 25 -49M32 -49Q36 -45 40 -49', 'none', 'l') : `<g class="parp">${c(21, -50, 2.6, '#222', 'n')}${c(35, -50, 2.600, '#222', 'n')}</g>`) + p('M24 -43L32 -43L28 -38Z', '#5a2d18', 'n') + p('M28 -38Q28 -33 22 -34M28 -38Q28 -33 34 -34', 'none', 'l'), f);
+  const pajaro = (x, y, s = 1, k = '#fff', f = 1) => g(x, y, s, an('flota', p('M-22 2L-38 -6L-34 8Z', k) + e(0, 0, 24, 13, k) + c(20, -10, 10, k) + p('M29 -12L40 -8L29 -5Z', '#f0a030') + `<g class="ala">${p('M-10 -2C-20 -30 2 -34 12 -4Z', k)}</g>` + c(22, -12, 2, '#222', 'n')), f);
+  const pez = (x, y, s = 1, k = '#f28c3a', f = 1, d = 0) => g(x, y, s, an('nada', p('M-18 0L-36 -12L-32 0L-36 12Z', k) + e(0, 0, 22, 13, k) + p('M-4 -12Q4 -24 12 -9Z', k) + c(11, -3, 2.600, '#222', 'n') + p('M14 5Q17 6 20 3', 'none', 'l'), d), f);
+  const elefante = (x, y, s = 1, f = 1) => g(x, y, s, r(-30, -22, 14, 23, '#9aa7b5', '', 4) + r(10, -22, 14, 23, '#9aa7b5', '', 4) + e(-6, -38, 38, 26, '#9aa7b5') + p('M46 -52C66 -46 64 -18 54 -8L47 -12C54 -22 50 -32 40 -32Z', '#9aa7b5') + c(34, -52, 21, '#9aa7b5') + p('M20 -70C-2 -76 -6 -40 14 -34C24 -36 28 -60 20 -70Z', '#c3ccd6') + c(40, -55, 2.600, '#222', 'n') + p('M38 -42Q43 -38 48 -42', 'none', 'l'), f);
+  const jirafa = (x, y, s = 1, f = 1) => g(x, y, s, r(-22, -36, 8, 37, '#f0c04c', '', 3) + r(8, -36, 8, 37, '#f0c04c', '', 3) + p('M4 -56L22 -112L36 -110L24 -40Z', '#f0c04c') + e(-2, -44, 27, 16, '#f0c04c') + p('M22 -124L22 -136M32 -124L33 -136', 'none', 'l') + e(32, -114, 17, 11, '#f0c04c') + [[-12, -48, 5], [2, -42, 5], [-2, -54, 4], [18, -62, 4], [23, -80, 4], [27, -95, 3]].map(q => c(...q, '#a8662a')).join('') + c(34, -117, 2.600, '#222', 'n') + p('M38 -108Q42 -106 46 -110', 'none', 'l'), f);
+  const burro = (x, y, s = 1, f = 1, k = '#a08c7c') => g(x, y, s, r(-28, -24, 9, 25, k, '', 3) + r(12, -24, 9, 25, k, '', 3) + e(-4, -34, 34, 18, k) + p('M16 -40L30 -72L46 -60L32 -28Z', k) + p('M32 -72L28 -96L40 -76Z', k) + p('M40 -74L46 -96L50 -70Z', k) + e(46, -58, 18, 12, k) + e(58, -54, 8, 8, '#e6dccf') + c(44, -62, 2.600, '#222', 'n') + p('M54 -50Q58 -47 62 -50', 'none', 'l'), f);
+  const granpez = (x, y, s = 1, f = 1, den = '') => g(x, y, s, an('flota', p('M-104 -4C-128 -44 -150 -44 -158 -40C-150 -20 -148 0 -152 24C-132 26 -118 18 -104 4Z', '#3f6fa8') + p('M-112 0C-96 -72 60 -88 100 -22C112 0 108 30 84 44C30 66 -80 56 -112 0Z', '#4f86c4') + p('M106 14C80 22 40 24 4 20C10 44 40 54 84 44C98 36 106 26 106 14Z', '#dcebf7') + p('M30 24L32 50M52 23L56 50M74 20L78 46', 'none', 'l') + p('M-20 20C-44 24 -54 46 -40 54C-24 50 -8 40 -4 22Z', '#3f6fa8') + c(66, -16, 9, '#fff') + c(68, -15, 4.500, '#222', 'n') + c(56, 2, 7, '#e8705a', 'x r') + den), f);
+
+  // ---- Paisaje
+  const nube = (x, y, s = 1, k = '#fff', d = 0) => g(x, y, s, an('nube', p('M-34 10C-52 10 -50 -12 -34 -10C-32 -28 -8 -30 -2 -18C8 -30 30 -22 28 -8C46 -10 48 10 32 10Z', k), d));
+  const sol = (x, y, s = 1) => g(x, y, s, an('gira', Array.from({ length: 10 }, (_, i) => `<g transform="rotate(${i * 36})">${p('M-5 -30L0 -44L5 -30Z', '#f7b733')}</g>`).join('')) + c(0, 0, 25, '#ffd85e') + c(-8, -3, 2.500, '#222', 'n') + c(8, -3, 2.500, '#222', 'n') + p('M-7 6Q0 13 7 6', 'none', 'l'));
+  const luna = (x, y, s = 1) => g(x, y, s, p('M10 -26C-22 -24 -26 20 8 26C-8 12 -8 -12 10 -26Z', '#fff1b8'));
+  const est = (x, y, s = 1, d = 0) => g(x, y, s, an('bri', p('M0 -10L3 -3L10 -3L4.500 2L7 9.500L0 5L-7 9.500L-4.500 2L-10 -3L-3 -3Z', '#ffe27a'), d));
+  const ests = (n = 16, y = 110) => Array.from({ length: n }, (_, i) => est((i * .618034 + .1) % 1 * 390 + 5, (i * .754878 + .2) % 1 * y + 8, .4 + (i % 4) * .18, i * .4)).join('');
+  const olas = (y, k = ['#4aa3d8', '#2f86c0'], h = 300) => k.map((q, i) => { let d = `M-80 ${y + i * 26}`; for (let j = 0; j < 14; j++) d += `q20 ${i % 2 ? 14 : -14} 40 0`; return an('ola' + (i % 2), p(d + `V${h + 20}H-80Z`, q)); }).join('');
+  const arbol = (x, y, s = 1, k = '#4f9a45', fr = '#e25b45') => g(x, y, s, p('M-7 0L-5 -40L5 -40L7 0Z', '#8a5a34') + p('M-34 -44C-46 -66 -28 -84 -16 -82C-10 -100 18 -98 20 -82C40 -82 44 -56 32 -44C22 -32 -22 -32 -34 -44Z', k) + [[-16, -58], [6, -70], [18, -52], [-2, -46]].map(q => c(...q, 4.500, fr)).join(''));
+  const palma = (x, y, s = 1) => g(x, y, s, p('M-6 0C-2 -30 -2 -50 2 -76L10 -74C8 -48 8 -26 8 0Z', '#a87443') + [[-1, 1, 8], [1, 1, 8], [-1, .8, -30], [1, .8, -30]].map(([a, b, t]) => `<g transform="translate(6 -76) scale(${a} ${b}) rotate(${t})">${p('M0 0C14 -20 40 -18 52 6C36 -4 18 -2 0 0Z', '#4f9a45')}</g>`).join(''));
+  const flor = (x, y, k = '#f28fb1', s = 1) => g(x, y, s, p('M-1.500 0L-1.500 -14L1.500 -14L1.500 0Z', '#3f7d2c') + [0, 72, 144, 216, 288].map(t => `<g transform="translate(0 -18) rotate(${t})">${c(0, -6, 4.500, k)}</g>`).join('') + c(0, -18, 4, '#ffd85e'));
+  const casa = (x, y, s = 1, k = '#ecd3a4') => g(x, y, s, r(-34, -50, 68, 50, k) + r(-38, -58, 76, 10, '#d9b57c', '', 2) + p('M-10 0V-24C-10 -38 10 -38 10 -24V0Z', '#8a5a34') + r(18, -40, 10, 10, '#6b4a34'));
+  const ciudad = (x, y, s = 1) => g(x, y, s, r(-96, -56, 192, 56, '#e3c08a') + r(-108, -92, 34, 92, '#d9ae70') + r(74, -92, 34, 92, '#d9ae70') + r(-30, -84, 60, 84, '#d9ae70') + [-108, -92, 74, 90, -30, -8, 14].map((q, i) => r(q, i < 4 ? -102 : -94, i < 4 ? 12 : 14, 11, '#d9ae70')).join('') + p('M-16 0V-38C-16 -58 16 -58 16 -38V0Z', '#8a5a34') + r(-96, -76, 10, 14, '#6b4a34') + r(86, -76, 10, 14, '#6b4a34') + r(-60, -36, 12, 14, '#6b4a34') + r(46, -36, 12, 14, '#6b4a34'));
+  const suelo = (k = '#8cc665', y = 215, k2) => (k2 ? p(`M-5 ${y - 18}Q90 ${y - 60} 200 ${y - 14}T405 ${y - 30}V305H-5Z`, k2) : '') + p(`M-5 ${y}Q110 ${y - 22} 220 ${y}T405 ${y - 6}V305H-5Z`, k);
+  const cielo = k => r(-5, -5, 410, 310, k, 'f');
+  const lluvia = an('llu', Array.from({ length: 46 }, (_, i) => p(`M${(i * 61) % 410} ${(i * 37) % 320 - 20}l-5 15`, 'none', 'x g')).join(''));
+  const iris = (x, y, s = 1) => g(x, y, s, ['#e2574c', '#f2994a', '#f7d154', '#5fb560', '#4a90d0', '#8a63b8'].map((k, i) => p(`M${-170 + i * 12} 0A${170 - i * 12} ${150 - i * 12} 0 0 1 ${170 - i * 12} 0L${158 - i * 12} 0A${158 - i * 12} ${138 - i * 12} 0 0 0 ${-158 + i * 12} 0Z`, k)).join(''));
+  const arca = (x, y, s = 1, dentro = '') => g(x, y, s, r(-58, -72, 116, 50, '#d9a066') + p('M-72 -70L-48 -100L48 -100L72 -70Z', '#a5522e') + r(-44, -62, 24, 22, '#fff1c9') + r(-12, -62, 24, 22, '#fff1c9') + r(20, -62, 24, 22, '#fff1c9') + dentro + p('M-108 -28L108 -28C104 8 84 26 62 26L-62 26C-84 26 -104 8 -108 -28Z', '#b5763f') + p('M-104 -10L104 -10M-94 8L94 8', 'none', 'l'));
+  const barco = (x, y, s = 1, gente = '', roto) => g(x, y, s, r(-3, -120, 7, 100, '#8a5a34') + p(roto ? 'M6 -116C50 -100 44 -70 30 -56L6 -46Z' : 'M6 -116C62 -100 66 -60 56 -42L6 -42Z', '#fff3dc') + gente + p('M-92 -24C-60 -16 60 -16 92 -24C88 10 66 26 44 26L-44 26C-66 26 -88 10 -92 -24Z', '#b5763f') + p('M-84 -4Q0 6 84 -4', 'none', 'l'));
+  const canasta = (x, y, s = 1, h = '') => g(x, y, s, h + p('M-54 -6L54 -6C52 20 36 30 24 30L-24 30C-36 30 -52 20 -54 -6Z', '#c98f4e') + p('M-50 6H50M-44 18H44M-26 -6L-20 30M0 -6V30M26 -6L20 30', 'none', 'l'));
+  const junco = (x, y, s = 1, d = 0) => g(x, y, s, an('mece', p('M-3 0C-4 -30 -4 -50 0 -74L4 -74C2 -50 3 -30 4 0Z', '#5a9a48') + r(-3, -92, 10, 24, '#8a5a34', '', 5) + p('M2 0C10 -26 20 -38 30 -46C24 -28 16 -12 8 0Z', '#6fb255'), d));
+  const cueva = p('M-5 -5H405V305H-5Z', '#6d5a55', 'f') + p('M-5 -5V305H46C20 250 60 210 34 150C20 100 70 60 60 -5Z', '#544440') + p('M405 -5V305H356C380 250 344 214 368 150C384 100 334 60 346 -5Z', '#544440') + p('M-5 246Q200 222 405 246V305H-5Z', '#8d7468');
+  const rayo = p('M150 -5H250L320 305H80Z', '#fff3b8', 'x luz');
+  const pesebre = (x, y, s = 1) => g(x, y, s, p('M-46 0L-30 -26M46 0L30 -26', 'none', 'l gr') + p('M-50 -26L50 -26L36 -4L-36 -4Z', '#a5703f') + p('M-52 -26C-40 -40 -26 -30 -14 -36C0 -42 14 -32 26 -38C40 -40 48 -34 52 -26Z', '#f3cf62'));
+  const montes = (k = '#b9a07a', k2 = '#cdb48c') => p('M-5 230L70 110L140 200L210 90L300 210L350 140L405 220V305H-5Z', k) + p('M-5 250Q120 190 240 232T405 224V305H-5Z', k2);
+
+  // ---- Los dibujos de cada historia, página por página
+  const noe = o => ({ ropa: '#8a5a9e', barba: '#e9e4da', pelo: '#e9e4da', ...o }), abr = o => ({ ropa: '#b5633c', barba: '#e9e4da', tela: '#f0dfb8', ...o }), sara = o => ({ ropa: '#4f9a9a', tela: '#f4b6a6', ...o });
+  const TUN = ['#e2574c', '#f7d154', '#5fb560', '#4a90d0'], jose = o => ({ ropa: '#f2994a', rayas: TUN, ...o }), mir = o => ({ ropa: '#e58aa8', largo: 1, ...o }), prin = o => ({ ropa: '#fff', faja: '#3fa7a0', largo: 1, pelo: '#1f1a1a', corona: 1, ...o });
+  const dav = o => ({ ropa: '#e9b04a', faja: '#a5522e', pelo: '#a34f24', ...o }), dan = o => ({ ropa: '#4a6fb0', faja: '#e2574c', barba: '#5a3a28', ...o }), rey = o => ({ ropa: '#8a3f8f', faja: '#f2c14e', barba: '#3a2a24', corona: 1, ...o });
+  const jon = o => ({ ropa: '#4f9a45', faja: '#f2c14e', barba: '#6b4028', ...o }), mar = o => ({ ropa: '#5a93cf', tela: '#a9cdee', ...o }), jse = o => ({ ropa: '#9a6a3f', tela: '#d9b98a', barba: '#5a3a28', ...o }), pas = o => ({ ropa: '#c8663a', tela: '#f3e2bd', barba: '#5a3a28', ...o });
+  const D = '#aee0f5', N = '#22335f', T = '#ffd9a0';
+  const E = {
+    creacion: [
+      cielo('#141b3a') + ests(22, 280) + an('late', c(200, 150, 92, '#fff3b8', 'x luz') + c(200, 150, 60, '#ffe98a')),
+      cielo(D) + nube(80, 60, 1.100) + nube(300, 44, .9, '#fff', 4) + nube(210, 104, .8, '#fff', 8) + olas(190),
+      cielo(D) + sol(335, 60) + suelo('#8cc665', 210, '#a9d784') + arbol(80, 226, 1.150) + arbol(320, 232, 1, '#6bae4f', '#f7b733') + palma(212, 214, 1) + [30, 130, 170, 250, 365].map((q, i) => flor(q, 270 + i % 2 * 14, ['#f28fb1', '#e2574c', '#a77bd0', '#fff', '#f2994a'][i], 1.200)).join(''),
+      r(-5, -5, 210, 310, D, 'f') + r(200, -5, 210, 310, N, 'f') + sol(100, 92, 1.300) + luna(312, 90, 1.300) + est(245, 50, 1) + est(362, 60, .9, 1) + est(270, 140, .7, 2) + est(350, 150, 1, 3) + suelo('#7dba5a', 236),
+      cielo(D) + pajaro(90, 60, .9, '#f7d154') + pajaro(290, 50, .8, '#e2574c', -1) + suelo('#8cc665', 158, '#a9d784') + jirafa(70, 218, .9) + elefante(318, 206, .9, -1) + leon(196, 206, .75) + olas(232) + pez(110, 278, .8) + pez(280, 282, .7, '#f7d154', -1, 1),
+      cielo(D) + sol(200, 54, .9) + suelo('#8cc665', 200, '#a9d784') + arbol(48, 224, 1.250) + arbol(356, 224, 1.250, '#6bae4f', '#f7b733') + per(160, 268, 1.100, { ropa: '#6bae4f', faja: '#3f7d2c', br: 'abajo' }) + per(238, 268, 1.050, { ropa: '#7dba5a', faja: '#e58aa8', largo: 1, br: 'alto', an: 'mece' }) + oveja(310, 282, .7, -1) + flor(84, 284) + flor(110, 290, '#a77bd0')
+    ],
+    noe: [
+      cielo(D) + nube(90, 50) + sol(340, 56, .8) + suelo('#8cc665', 214, '#a9d784') + casa(80, 214, 1) + per(210, 268, 1.250, noe({ br: 'reza' })) + arbol(334, 228, 1),
+      cielo(T) + suelo('#d9bd7f', 220) + arca(200, 216, 1.200) + per(60, 280, .95, noe({ br: 'alto', mano: g(0, 40, 1, r(-2, -4, 5, 26, '#8a5a34') + r(-11, 18, 23, 11, '#8d97a3', '', 2)) })) + per(338, 282, .85, { ropa: '#4f9a9a', br: 'arriba' }) + r(110, 270, 90, 9, '#c98f4e', '', 2) + r(124, 260, 90, 9, '#c98f4e', '', 2),
+      cielo(D) + suelo('#8cc665', 206, '#a9d784') + arca(272, 190, 1.050) + p('M60 262L176 186L200 198L96 276Z', '#c98f4e') + elefante(46, 254, .7) + elefante(118, 226, .55) + jirafa(210, 282, .62, -1) + jirafa(258, 284, .62, -1) + leon(338, 282, .6, -1) + pajaro(60, 70, .7, '#fff') + pajaro(120, 48, .7, '#fff'),
+      cielo('#6d86a5') + nube(90, 44, 1.500, '#4f627d') + nube(290, 40, 1.600, '#4f627d', 5) + an('barco', arca(200, 190, 1.150, g(-32, -40, .24, per(0, 4, 1, noe())) + g(32, -40, .3, leon(-22, 14, 1)))) + olas(204, ['#3b78a8', '#2a5f8c']) + lluvia,
+      cielo(D) + nube(70, 60) + sol(340, 56, .8) + olas(206) + an('barco', arca(150, 196, 1, g(0, -40, .28, per(0, 14, 1, noe())))) + g(300, 130, 1, an('flota', '')) + pajaro(296, 130, 1.200, '#fff', -1) + g(248, 122, 1, p('M0 0C-10 8 -18 8 -26 4M-8 5C-10 -2 -16 -4 -20 -4C-18 2 -14 5 -8 5M-14 8C-14 14 -20 18 -26 17C-24 11 -20 8 -14 8', '#5a9a48')),
+      cielo(D) + iris(200, 212, 1.100) + suelo('#8cc665', 212, '#a9d784') + arca(330, 214, .6) + per(120, 278, 1.200, noe({ br: 'arriba', an: 'brinca' })) + per(200, 280, 1.100, { ropa: '#e58aa8', tela: '#f7d9a8', br: 'reza' }) + oveja(290, 284, .8, -1) + leon(44, 286, .5)
+    ],
+    abraham: [
+      cielo(T) + sol(330, 60) + montes() + palma(40, 236) + g(290, 262, 1, p('M-64 0L0 -92L64 0Z', '#c8663a') + p('M-14 0L0 -40L14 0Z', '#6b4028')) + per(122, 272, 1.150, abr({ br: 'abajo' })) + per(192, 272, 1.050, sara({ br: 'reza' })),
+      cielo(T) + sol(60, 60) + montes('#c8a878', '#e0c48e') + per(230, 270, 1.150, abr({ br: 'lado', f: -1, an: 'anda', mano: '' })) + per(160, 272, 1.050, sara({ an: 'anda' })) + burro(330, 276, 1, -1) + r(306, 224, 34, 20, '#c8412f', '', 4) + oveja(60, 284, .8, 1, 'anda'),
+      cielo(N) + ests(38, 180) + suelo('#4d6b4a', 236, '#3c5748') + per(200, 288, 1.300, abr({ br: 'arriba' })),
+      cielo(T) + suelo('#e0c48e', 226, '#d2b179') + arbol(330, 236, 1.400, '#5f9a4f', '#5f9a4f') + g(70, 262, 1, p('M-64 0L0 -92L64 0Z', '#c8663a') + p('M-14 0L0 -40L14 0Z', '#6b4028')) + per(168, 276, 1.200, abr({ br: 'reza', cara: 'serio' })) + per(248, 278, 1.100, sara({ br: 'reza', cara: 'triste' })),
+      cielo('#ffe9c4') + p('M-5 -5H405L340 60Q200 20 60 60Z', '#c8663a') + p('M-5 -5L60 60L20 305H-5ZM405 -5L340 60L380 305H405Z', '#a84f2c') + p('M-5 262Q200 246 405 262V305H-5Z', '#d9ae70') + per(140, 284, 1.350, sara({ br: 'reza' })) + per(262, 284, 1.400, abr({ br: 'reza', an: 'mece' })) + bebe(204, 226, .95, '#fff'),
+      cielo(D) + sol(60, 56, .9) + suelo('#8cc665', 214, '#a9d784') + per(120, 276, 1.200, abr({ br: 'abre' })) + per(206, 282, .75, { ropa: '#f2994a', br: 'arriba', an: 'brinca' }) + per(288, 276, 1.100, sara({ br: 'abre' })) + arbol(360, 220, 1) + flor(50, 280) + flor(246, 290, '#a77bd0') + est(180, 60, 1.400) + est(230, 40, 1.100, 1) + est(280, 70, 1.300, 2)
+    ],
+    jose: [
+      cielo(D) + nube(300, 50) + suelo('#8cc665', 214, '#a9d784') + casa(66, 214, 1) + per(170, 276, 1.150, { ropa: '#7a6aa8', barba: '#e9e4da', tela: '#f0dfb8', br: 'lado' }) + per(262, 278, 1.100, jose({ br: 'arriba', an: 'brinca' })) + oveja(350, 284, .8, -1),
+      cielo(N) + ests(14, 130) + luna(340, 60) + p('M-5 230Q200 216 405 230V305H-5Z', '#6a5040') + g(150, 262, 1, r(-90, -10, 210, 26, '#a5703f', '', 6) + r(-86, -26, 60, 20, '#fff', '', 8) + g(-54, -20, .9, `<g transform="rotate(-90) translate(0 84)">${per(0, 0, 1, jose({ cara: 'duerme' }))}</g>`) + p('M-10 -34C40 -50 90 -42 118 -10L118 4L-10 4Z', '#4a90d0')) + g(268, 120, 1, p('M-70 0C-96 -4 -92 -38 -68 -38C-60 -66 -16 -66 -8 -48C10 -70 58 -58 56 -34C84 -34 84 0 58 2Z', '#fff') + [-46, -18, 10, 38].map((q, i) => g(q, -4, .55, p('M-6 0L-8 -40M0 0V-46M6 0L8 -40', 'none', 'l') + e(-8, -44, 5, 11, '#f3cf62') + e(0, -50, 5, 11, '#f3cf62') + e(8, -44, 5, 11, '#f3cf62') + r(-12, -24, 24, 6, '#c98f4e'))).join('')) + c(192, 152, 7, '#fff') + c(178, 172, 4.500, '#fff'),
+      cielo(T) + montes('#c8a878', '#e0c48e') + per(46, 268, .95, { ropa: '#7a5a3a', barba: '#3a2a24', cara: 'serio' }) + per(104, 272, .95, { ropa: '#5a7a4a', barba: '#6b4028', cara: 'serio' }) + per(212, 278, .95, { ropa: '#e9dcc0', cara: 'triste', an: 'anda', f: -1 }) + burro(306, 278, 1.200) + r(276, 214, 40, 22, '#c8412f', '', 4),
+      cielo('#f0d9a8') + [50, 350].map(q => r(q - 18, 20, 36, 230, '#d9ae70') + r(q - 26, 10, 52, 16, '#c8412f', '', 3) + r(q - 26, 240, 52, 16, '#c8412f', '', 3)).join('') + p('M-5 256H405V305H-5Z', '#c99a5c') + g(290, 270, 1.200, r(-32, -88, 64, 88, '#b5763f', '', 6) + per(0, -10, .9, { ropa: '#fff', faja: '#3fa7a0', piel: '#c88a5a', pelo: '#1f1a1a', corona: 1, br: 'abre' })) + per(150, 278, 1.200, { ropa: '#fff', faja: '#4a90d0', br: 'lado' }),
+      cielo(D) + sol(200, 50, .8) + suelo('#e8cf8a', 218) + [70, 330].map(q => g(q, 216, 1, r(-46, -86, 92, 86, '#e3c08a') + p('M-50 -86C-46 -124 46 -124 50 -86Z', '#c8663a') + r(-14, -36, 28, 36, '#8a5a34'))).join('') + per(200, 270, 1.150, { ropa: '#fff', faja: '#f2c14e', pelo: '#1f1a1a', corona: 1, br: 'abre' }) + [[116, 284], [142, 288], [262, 288], [288, 284]].map(([a, b]) => g(a, b, 1, p('M-13 0C-20 -22 -8 -28 -6 -32H6C8 -28 20 -22 13 0Z', '#dcb878') + p('M-7 -30H7', 'none', 'l'))).join(''),
+      cielo('#ffe3b0') + [30, 370].map(q => r(q - 18, 10, 36, 246, '#d9ae70')).join('') + p('M-5 252H405V305H-5Z', '#c99a5c') + per(84, 274, 1, { ropa: '#5a7a4a', barba: '#6b4028', br: 'reza' }) + per(324, 274, 1, { ropa: '#7a5a3a', barba: '#3a2a24', br: 'reza' }) + per(174, 284, 1.250, { ropa: '#fff', faja: '#f2c14e', pelo: '#1f1a1a', corona: 1, br: 'abre' }) + per(240, 284, 1.150, { ropa: '#7a6aa8', barba: '#8a5a3a', br: 'abre' }) + g(207, 100, 1.300, an('late', p('M0 12C-26 -6 -14 -26 0 -12C14 -26 26 -6 0 12Z', '#e2574c')))
+    ],
+    moises: [
+      cielo('#ffe3b0') + r(-5, 236, 410, 70, '#c99a5c') + r(290, 60, 60, 60, '#aee0f5') + p('M320 60V120M290 90H350', 'none', 'l') + per(160, 274, 1.350, { ropa: '#5a93cf', tela: '#f4dcb0', br: 'reza' }) + bebe(172, 212, .8) + per(262, 276, .9, mir({ br: 'reza' })),
+      cielo('#ffe3b0') + r(-5, 236, 410, 70, '#c99a5c') + per(110, 274, 1.250, { ropa: '#5a93cf', tela: '#f4dcb0', br: 'lado' }) + per(316, 276, .95, mir({ br: 'lado', f: -1 })) + canasta(214, 250, 1.050),
+      cielo(D) + suelo('#8cc665', 170, '#a9d784') + palma(330, 168, 1) + olas(200) + an('barco', canasta(200, 226, 1.150, bebe(6, -8, 1))) + junco(40, 270, 1.100) + junco(80, 290, 1, 1) + junco(330, 280, 1.100, 2) + junco(370, 270, 1, 3) + per(120, 196, .6, mir({ br: 'reza' })),
+      cielo(D) + sol(50, 50, .8) + suelo('#8cc665', 190, '#a9d784') + palma(60, 188, 1) + per(268, 236, 1.150, prin({ br: 'lado', f: -1 })) + per(346, 226, .95, { ropa: '#f7d154', largo: 1, pelo: '#1f1a1a' }) + olas(232) + an('barco', canasta(150, 250, 1, bebe(6, -8, 1))) + junco(30, 296, 1),
+      cielo(D) + nube(90, 50) + suelo('#8cc665', 210, '#a9d784') + palma(366, 220, 1.100) + per(120, 280, 1, mir({ br: 'lado', an: 'brinca' })) + per(246, 280, 1.300, prin({ br: 'reza' })) + bebe(256, 220, .8),
+      cielo('#ffe3b0') + [30, 370].map(q => r(q - 16, 10, 32, 246, '#d9ae70') + r(q - 24, 4, 48, 14, '#3fa7a0', '', 3)).join('') + p('M-5 252H405V305H-5Z', '#c99a5c') + per(130, 284, 1.250, prin({ br: 'lado' })) + per(212, 284, .85, { ropa: '#fff', faja: '#e2574c', br: 'arriba', an: 'brinca' }) + per(294, 284, 1.200, { ropa: '#5a93cf', tela: '#f4dcb0', br: 'abre' })
+    ],
+    david: [
+      cielo(D) + sol(336, 56, .9) + suelo('#8cc665', 212, '#a9d784') + arbol(50, 222, 1.100) + per(200, 276, 1.150, dav({ br: 'lado', mano: cayado })) + oveja(110, 278, .9) + oveja(300, 266, .8, -1) + oveja(330, 292, .9, -1),
+      cielo(T) + montes() + per(270, 286, 2, { ropa: '#7d8794', faja: '#5a4a3a', barba: '#2a2020', casco: '#b98a3a', cara: 'serio', br: 'arriba', mano: g(0, 36, 1, r(-3, -34, 6, 70, '#8a5a34')) }) + [36, 82, 126].map((q, i) => per(q, 280 - i % 2 * 8, .65, { ropa: '#5a7a4a', casco: '#8d97a3', cara: 'triste' })).join(''),
+      cielo(T) + suelo('#d9bd7f', 220, '#c8a878') + g(90, 236, 1, p('M-74 0L0 -120L74 0Z', '#c8412f') + p('M-18 0L0 -56L18 0Z', '#5a2d18')) + per(200, 276, 1, dav({ br: 'arriba' })) + per(300, 280, 1.300, rey({ ropa: '#4a6fb0', br: 'abre' })),
+      cielo(D) + suelo('#8cc665', 190, '#a9d784') + arbol(340, 190, 1) + per(150, 244, 1.200, dav({ br: 'abre' })) + olas(236, ['#6fc0e8', '#4aa3d8']) + [[210, 262], [236, 276], [264, 260], [290, 278], [318, 264]].map(([a, b]) => e(a, b, 12, 8, '#a9a3a0')).join(''),
+      cielo(T) + montes() + per(96, 284, 1, dav({ br: 'alto', cara: 'serio', mano: g(0, 38, 1, an('gira2', p('M0 0Q14 20 4 40', 'none', 'l') + e(4, 44, 8, 6, '#a9a3a0'))) })) + per(290, 290, 1.950, { ropa: '#7d8794', faja: '#5a4a3a', barba: '#2a2020', casco: '#b98a3a', cara: 'serio', br: 'abre' }) + e(186, 120, 8, 6, '#a9a3a0') + p('M168 126L150 134M170 118L148 120', 'none', 'l'),
+      cielo(D) + sol(200, 50, .9) + suelo('#8cc665', 214, '#a9d784') + per(200, 278, 1.200, dav({ br: 'arriba', an: 'brinca' })) + [60, 118, 284, 342].map((q, i) => per(q, 274 + i % 2 * 10, .85, { ropa: ['#5a7a4a', '#4a90d0', '#c8663a', '#7a6aa8'][i], casco: i % 2 ? '#8d97a3' : 0, br: 'arriba', an: 'brinca' })).join('')
+    ],
+    daniel: [
+      cielo('#f6dfae') + r(276, 40, 80, 110, D) + p('M316 40V150M276 96H356', 'none', 'l') + r(-5, 240, 410, 66, '#b98a5a') + per(150, 280, 1.350, dan({ br: 'reza' })) + g(290, 262, 1, r(-40, -34, 80, 8, '#8a5a34') + r(-34, -28, 8, 28, '#8a5a34') + r(26, -28, 8, 28, '#8a5a34') + r(-24, -46, 44, 12, '#fff3dc', '', 5)),
+      cielo('#e9cfa0') + [40, 360].map(q => r(q - 16, 10, 32, 240, '#d9ae70')).join('') + r(-5, 246, 410, 60, '#b98a5a') + g(280, 266, 1.200, r(-36, -100, 72, 100, '#c8412f', '', 8) + per(0, -8, .95, rey({ br: 'abre', cara: 'serio' }))) + per(92, 278, 1.050, { ropa: '#5a7a4a', barba: '#2a2020', cara: 'serio', br: 'lado', mano: g(0, 40, 1, r(-14, -10, 28, 34, '#fff3dc', '', 3)) }) + per(158, 282, 1, { ropa: '#7a5a3a', barba: '#6b4028', cara: 'serio' }),
+      cielo('#f6dfae') + r(120, 24, 160, 140, D) + ciudad(200, 164, .55) + p('M200 24V60M120 164H280', 'none', 'l') + r(-5, 240, 410, 66, '#b98a5a') + g(200, 284, 1.300, per(0, 0, 1, dan({ br: 'reza', cara: 'duerme' }))) + p('M64 24C90 90 80 180 60 240L40 240L40 24ZM336 24C310 90 320 180 340 240L360 240L360 24Z', '#c8412f'),
+      cueva + p('M140 -5H260L276 60Q200 84 124 60Z', '#aee0f5') + per(200, 226, .95, dan({ br: 'arriba', cara: 'serio' })) + leon(78, 270, 1) + leon(330, 270, 1, -1) + leon(200, 294, .7),
+      cueva + rayo + per(200, 226, 1.100, { ropa: '#fff', faja: '#f2c14e', alas: 1, pelo: '#a8662a', br: 'abre' }) + per(120, 284, 1.050, dan({ br: 'abajo' })) + leon(290, 280, 1, -1, 1) + leon(52, 292, .6, 1, 1) + leon(196, 296, .6, 1, 1),
+      cielo(D) + sol(60, 56, .9) + suelo('#d9bd7f', 214, '#c8a878') + per(150, 278, 1.250, dan({ br: 'arriba', an: 'brinca' })) + per(258, 280, 1.250, rey({ br: 'arriba' })) + leon(350, 288, .6, -1) + nube(260, 50)
+    ],
+    jonas: [
+      cielo(D) + nube(300, 50) + sol(60, 56, .9) + suelo('#e0c48e', 216, '#d2b179') + ciudad(300, 200, .6) + per(130, 278, 1.300, jon({ br: 'reza' })) + palma(40, 230, .9),
+      cielo(D) + sol(340, 56, .9) + nube(110, 50) + an('barco', barco(200, 210, 1.300, per(-44, -14, .62, jon()) + per(-78, -16, .5, { ropa: '#c8663a', br: 'abre' }))) + olas(226) + pez(330, 284, .6),
+      cielo('#55688a') + nube(80, 44, 1.500, '#3d4c68') + nube(290, 40, 1.700, '#3d4c68', 4) + p('M330 60L306 104L322 104L300 150L346 92L328 92L346 60Z', '#ffe27a') + an('barco2', barco(200, 200, 1.300, per(-62, -12, .52, { ropa: '#c8663a', cara: 'triste', br: 'arriba' }) + per(-28, -10, .55, jon({ cara: 'triste' })) + per(52, -12, .5, { ropa: '#7a6aa8', cara: 'triste', br: 'arriba' }), 1)) + olas(196, ['#33658f', '#264f73', '#1d4060']) + lluvia,
+      cielo('#2f86c0') + p('M-5 270Q100 250 200 268T405 262V305H-5Z', '#e8cf8a') + granpez(210, 140, 1.250, 1, e(-24, 0, 44, 34, '#bfe0f5') + g(-24, 32, .54, per(0, 0, 1, jon({ br: 'reza', cara: 'duerme' })))) + pez(50, 60, .6) + pez(350, 246, .6, '#f7d154', -1, 1) + pez(80, 250, .5, '#e58aa8', 1, 2) + [[330, 60], [346, 40], [338, 20]].map(q => c(...q, 5, '#dcebf7')).join(''),
+      cielo(D) + sol(60, 50, .8) + olas(150) + granpez(120, 176, .8) + p('M190 305C200 230 280 206 405 214V305Z', '#e8cf8a') + per(300, 272, 1.150, jon({ br: 'arriba', an: 'brinca' })) + palma(376, 232, 1),
+      cielo(D) + nube(70, 46) + suelo('#e0c48e', 206) + ciudad(200, 206, 1.350) + per(200, 284, 1.100, jon({ br: 'abre' })) + [[50, '#c8663a'], [104, '#5a93cf'], [296, '#e58aa8'], [350, '#7a6aa8']].map(([q, k], i) => per(q, 282 + i % 2 * 6, .8, { ropa: k, br: i % 2 ? 'reza' : 'arriba', largo: i > 1, an: i % 2 ? '' : 'brinca' })).join('')
+    ],
+    nacimiento: [
+      cielo('#ffe9c4') + r(-5, 240, 410, 66, '#c99a5c') + rayo + r(30, 60, 60, 70, D) + per(280, 236, 1.250, { ropa: '#fff', faja: '#f2c14e', alas: 1, pelo: '#a8662a', br: 'abre', an: 'flota' }) + per(130, 282, 1.250, mar({ br: 'reza' })),
+      cielo('#6f7fb8') + ests(10, 90) + montes('#5a5a80', '#8a7a78') + per(80, 278, 1.200, jse({ br: 'lado', mano: cayado, an: 'anda' })) + burro(220, 282, 1.400) + per(210, 238, .85, mar({ br: 'reza' })) + g(350, 214, .5, casa(0, 0, 1)) + g(310, 208, .4, casa(0, 0, 1)),
+      cielo(N) + ests(12, 60) + p('M40 110L200 40L360 110V262H40Z', '#a5703f') + p('M70 126H330V262H70Z', '#6b4a34') + p('M20 118L200 30L380 118L372 130L200 48L28 130Z', '#d9ae70') + suelo('#c9a662', 262) + burro(96, 270, .8) + burro(312, 270, .85, -1, '#c98f6a') + per(148, 280, 1.050, mar({ br: 'reza' })) + per(258, 280, 1.100, jse({ br: 'reza' })) + pesebre(203, 290, 1) + bebe(208, 254, .8) + est(200, 20, 1.700),
+      cielo(N) + ests(18, 130) + suelo('#4d7a4a', 220, '#3c6148') + an('late', c(290, 100, 70, '#fff3b8', 'x luz')) + per(290, 160, 1.050, { ropa: '#fff', faja: '#f2c14e', alas: 1, pelo: '#a8662a', br: 'arriba', an: 'flota' }) + per(70, 278, 1.050, pas({ br: 'arriba' })) + per(146, 284, .95, { ropa: '#5a93cf', tela: '#f0dfb8', br: 'arriba' }) + oveja(230, 284, .85) + oveja(330, 290, .8, -1),
+      cielo(N) + ests(12, 60) + p('M60 110L200 40L340 110V262H60Z', '#a5703f') + p('M88 126H312V262H88Z', '#6b4a34') + p('M40 118L200 30L360 118L352 130L200 48L48 130Z', '#d9ae70') + suelo('#c9a662', 262) + per(150, 274, .95, mar({ br: 'reza' })) + per(254, 274, 1, jse({ br: 'reza' })) + pesebre(203, 288, 1) + bebe(208, 252, .8) + per(44, 288, 1, pas({ br: 'reza' })) + oveja(100, 296, .7) + per(356, 288, .9, { ropa: '#5a93cf', tela: '#f0dfb8', br: 'reza' }) + est(200, 20, 1.700),
+      cielo(N) + ests(24, 140) + est(200, 70, 4) + suelo('#4d7a4a', 230, '#3c6148') + casa(70, 226, .8) + casa(330, 222, .8) + casa(262, 214, .6) + per(150, 284, 1, pas({ br: 'arriba', an: 'brinca' })) + per(222, 286, .9, { ropa: '#5a93cf', tela: '#f0dfb8', br: 'arriba', an: 'brinca' }) + oveja(310, 290, .8, -1) + oveja(66, 292, .7)
+    ],
+    oveja: [
+      cielo(D) + sol(340, 56, .9) + nube(100, 50) + suelo('#8cc665', 200, '#a9d784') + per(200, 270, 1.150, pas({ br: 'lado', mano: cayado })) + oveja(70, 236, .75) + oveja(130, 262, .8) + oveja(60, 288, .85) + oveja(290, 236, .7, -1) + oveja(320, 266, .8, -1) + oveja(280, 294, .85, -1),
+      cielo('#f7c88a') + suelo('#7db25a', 212, '#94c26e') + g(300, 250, 1, p('M-54 0V-40M-18 0V-40M18 0V-40M54 0V-40', 'none', 'l gr') + p('M-64 -32H64V-24H-64ZM-64 -14H64V-6H-64Z', '#a5703f')) + oveja(270, 246, .65) + oveja(330, 246, .65, -1) + per(150, 280, 1.250, pas({ br: 'arriba', cara: 'triste' })),
+      cielo('#4a5a88') + luna(330, 60) + ests(10, 100) + montes('#3f4a68', '#55607a') + p('M0 305C20 250 80 250 96 305Z', '#6d6a70') + p('M310 305C320 262 380 256 405 290V305Z', '#6d6a70') + [[70, 236], [340, 236]].map(([a, b]) => g(a, b, 1, p('M-4 0C-10 -20 -30 -24 -34 -40C-18 -36 -8 -34 -2 -46C2 -34 16 -34 30 -44C28 -24 8 -20 4 0Z', '#4d6b4a'))).join('') + oveja(200, 270, 1.300, 1, 'tiembla') + c(246, 208, 4, '#8fd0f0'),
+      cielo('#5a6a98') + ests(14, 100) + montes('#4a5578', '#66708a') + per(150, 276, 1.200, pas({ br: 'lado', an: 'anda', cara: 'serio', mano: g(0, 40, 1, c(0, 12, 34, '#fff3b8', 'x luz') + p('M-9 2H9L12 22H-12Z', '#ffd85e') + p('M-6 2Q0 -10 6 2', 'none', 'l')) })) + p('M280 305C290 246 390 240 405 280V305Z', '#7d7a80') + oveja(338, 262, .55, -1),
+      cielo('#ffd2a0') + sol(60, 80, 1) + montes('#c8a878', '#a9d784') + per(200, 290, 1.250, pas({ br: 'arriba' })) + oveja(196, 162, 1.250, 1, ''),
+      cielo(D) + sol(200, 48, .8) + suelo('#8cc665', 212, '#a9d784') + casa(56, 212, .9) + casa(350, 208, .8) + per(200, 280, 1.150, pas({ br: 'arriba', an: 'brinca' })) + per(110, 282, 1, { ropa: '#e58aa8', largo: 1, br: 'arriba', an: 'brinca' }) + per(296, 282, 1, { ropa: '#4a90d0', br: 'arriba', an: 'brinca' }) + oveja(246, 296, .7) + oveja(50, 290, .7) + [[90, 60, '#e2574c'], [140, 90, '#f7d154'], [270, 90, '#a77bd0'], [320, 50, '#5fb560']].map(q => c(q[0], q[1], 7, q[2])).join('')
+    ]
+  };
+  // La planta que crece con las estrellas
+  const planta = n => { const k = n >= 40 ? 4 : n >= 25 ? 3 : n >= 12 ? 2 : n >= 1 ? 1 : 0; return `<svg class="nk" viewBox="-60 -120 120 130" aria-hidden="true">${[
+    e(0, -8, 9, 7, '#a8662a'), p('M-2 -4C-3 -16 -2 -22 0 -30L3 -30C2 -20 3 -12 3 -4Z', '#5a9a48') + an('mece', p('M1 -28C-16 -44 -28 -34 -28 -26C-18 -20 -8 -20 1 -28Z', '#6fb255') + p('M1 -28C16 -46 30 -36 30 -28C20 -20 10 -20 1 -28Z', '#6fb255')),
+    p('M-3 -4L-2 -60L3 -60L4 -4Z', '#5a9a48') + an('mece', [[-24, 1], [-42, .8], [-58, .6]].map(([y, s]) => `<g transform="translate(0 ${y}) scale(${s})">${p('M0 0C-18 -18 -32 -8 -32 0C-20 8 -8 6 0 0ZM0 0C18 -18 32 -8 32 0C20 8 8 6 0 0Z', '#6fb255')}</g>`).join('')),
+    arbol(0, -4, .9, '#5a9a48', '#6fb255'), arbol(0, -4, 1.150, '#4f9a45') + est(-40, -96, 1) + est(42, -100, 1.100, 1)][k]}${p('M-46 6C-30 -8 30 -8 46 6Z', '#8a5a34')}</svg>`; };
+  const estrella = si => `<svg class="nk" viewBox="-12 -12 24 24" aria-hidden="true">${p('M0 -10L3 -3L10 -3L4.500 2L7 9.500L0 5L-7 9.500L-4.500 2L-10 -3L-3 -3Z', si ? '#f7c733' : 'transparent')}</svg>`;
+  return { E, planta, estrella, svg: (id, n, k = '', t = '') => `<svg class="nk ${k}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="${t}">${E[id][n]}</svg>` };
+})();
+
+// ---- ninos.js
+// ===================== HISTORIAS PARA NIÑOS =====================
+// Cada historia: id, título, cita, dibujo para colorear, páginas (x), qué aprendimos (e), preguntas (p: la primera respuesta es la correcta), para platicar (h) y oración (o)
+const NINOS = [
+{ id: 'creacion', t: 'Dios hizo todo', c: 'Génesis 1', k: 4, x: [
+'Hace mucho, muchísimo tiempo, no había nada. No había sol, ni flores, ni perritos, ni niños. Todo estaba oscuro. Pero Dios sí estaba. Y un día Dios habló y dijo: «Que haya luz». ¡Y la luz apareció!',
+'El segundo día, Dios hizo el cielo. Lo puso allá arriba, grande y bonito, y abajo quedó el agua. Dios solo tenía que hablar, y todo lo que decía se hacía. ¡Así de poderoso es!',
+'El tercer día, Dios juntó el agua y salió la tierra seca. Luego la llenó de pasto, de flores de colores y de árboles con fruta rica: mangos, manzanas y plátanos. Dios vio todo y dijo que era bueno.',
+'El cuarto día, Dios puso el sol para alumbrar de día. Para la noche hizo la luna y tantas estrellas que nadie las puede contar. Por eso, aunque sea de noche, nunca estamos en completa oscuridad.',
+'El quinto día, Dios llenó el mar de peces y el cielo de pajaritos. El sexto día hizo a los animales de la tierra: leones, elefantes, jirafas y ovejas. ¡Cuánto ruido se empezó a oír!',
+'Pero faltaba algo muy especial. Dios hizo al hombre y a la mujer, Adán y Eva, para que fueran sus amigos y cuidaran todo. Dios miró lo que había hecho y vio que era muy bueno. Y el séptimo día descansó.'],
+e: 'Dios hizo todo lo que vemos, y también te hizo a ti. Eres muy especial para Él.',
+p: [['¿Quién hizo el sol, la luna y las estrellas?', ['Dios', 'Adán', 'Los animales']], ['¿Qué fue lo primero que hizo Dios?', ['La luz', 'Los peces', 'Las flores']], ['¿Qué hizo Dios el séptimo día?', ['Descansó', 'Hizo el mar', 'Hizo los pájaros']]],
+h: '¿Qué es lo que más te gusta de todo lo que Dios hizo? ¿Cómo lo podemos cuidar?', o: 'Señor, gracias por el sol, por los animales y por haberme hecho a mí. En el nombre de Jesús, amén.' },
+
+{ id: 'noe', t: 'Noé y el arca', c: 'Génesis 6', k: 2, x: [
+'Había una vez un hombre llamado Noé. En ese tiempo la gente se portaba muy mal: se peleaban y se habían olvidado de Dios. Pero Noé era diferente. Noé amaba a Dios y le hacía caso.',
+'Un día Dios le dijo: «Noé, va a venir mucha agua. Construye un barco muy grande, que se llame arca». Noé obedeció. Él y su familia trabajaron mucho tiempo. ¡Tac, tac, tac!, sonaba el martillo.',
+'Cuando el arca estuvo lista, llegaron los animales. Venían en parejas: dos elefantes, dos jirafas, dos leones, dos pajaritos. Todos subieron. También subió Noé con su familia, y Dios cerró la puerta.',
+'Entonces empezó a llover. ¡Plic, ploc, plic, ploc! Llovió cuarenta días y cuarenta noches. El agua subió y tapó hasta los cerros. Pero el arca flotaba, y adentro todos estaban a salvo, porque Dios los cuidaba.',
+'Cuando dejó de llover, Noé mandó una palomita para ver si ya había tierra seca. La palomita regresó con una hojita verde de olivo en el pico. ¡Qué alegría! Las plantas estaban creciendo otra vez.',
+'Por fin salieron todos del arca. Lo primero que hizo Noé fue darle gracias a Dios. Entonces Dios puso en el cielo un arcoíris y prometió: «Nunca más voy a cubrir toda la tierra con agua». Y Dios siempre cumple.'],
+e: 'Cuando obedecemos a Dios, Él nos cuida. Y siempre cumple lo que promete.',
+p: [['¿Qué le pidió Dios a Noé que construyera?', ['Un arca', 'Una casa', 'Una torre']], ['¿Qué trajo la palomita en el pico?', ['Una hoja de olivo', 'Una flor', 'Un pescadito']], ['¿Qué puso Dios en el cielo como señal de su promesa?', ['Un arcoíris', 'Un cometa', 'Una nube negra']]],
+h: '¿Cuándo te cuesta trabajo obedecer? ¿Qué te ayudaría?', o: 'Señor, ayúdame a obedecerte como Noé. Gracias porque siempre me cuidas. En el nombre de Jesús, amén.' },
+
+{ id: 'abraham', t: 'Abraham y las estrellas', c: 'Génesis 15', k: 2, x: [
+'Había una vez un hombre llamado Abraham. Él y su esposa Sara vivían en una tienda de campaña y tenían muchas ovejas. Eran felices, pero les faltaba algo que querían mucho: un bebé.',
+'Un día Dios le dijo: «Abraham, deja tu tierra y ve al lugar que yo te voy a enseñar». Abraham no sabía cómo era ese lugar, ¡pero confió! Juntó sus cosas, sus animales y a su familia, y empezó a caminar.',
+'Una noche, Dios lo sacó de su tienda y le dijo: «Mira el cielo. ¿Puedes contar las estrellas?». Una, dos, tres… ¡eran muchísimas! «Así de grande va a ser tu familia», le prometió Dios. Y Abraham le creyó.',
+'Pasó un año, y otro, y otro más. A Abraham y a Sara les salieron canas y arrugas, y el bebé no llegaba. Era difícil esperar. Pero Dios no se había olvidado de su promesa.',
+'Y un día, cuando ya eran viejitos, ¡nació su bebé! Sara se rió de pura alegría. Le pusieron Isaac, que quiere decir «risa». Abraham lo cargó y le dio gracias a Dios.',
+'Isaac creció, tuvo hijos, y sus hijos tuvieron más hijos. La familia se hizo tan grande como las estrellas del cielo. Así que cuando mires las estrellas, acuérdate: lo que Dios promete, lo cumple.'],
+e: 'A veces hay que esperar, pero Dios nunca se olvida de lo que prometió.',
+p: [['¿Qué le pidió Dios a Abraham que contara?', ['Las estrellas', 'Las ovejas', 'Las piedras']], ['¿Cómo se llamó el bebé de Abraham y Sara?', ['Isaac', 'Noé', 'David']], ['¿Qué hizo Abraham cuando Dios le hizo una promesa?', ['Le creyó', 'Se enojó', 'Se escondió']]],
+h: '¿Qué cosa has tenido que esperar mucho tiempo? ¿Cómo te sentiste?', o: 'Señor, enséñame a esperar y a confiar en ti como Abraham. En el nombre de Jesús, amén.' },
+
+{ id: 'jose', t: 'José, el de la túnica de colores', c: 'Génesis 37', k: 0, x: [
+'Había una vez un muchacho llamado José, que tenía once hermanos. Su papá, Jacob, lo quería mucho y le regaló una túnica preciosa, de muchos colores. Pero sus hermanos se pusieron celosos.',
+'Una noche José soñó que los manojos de trigo de sus hermanos se inclinaban delante del suyo. En la mañana les contó su sueño, y ellos se enojaron todavía más: «¿Tú vas a mandar sobre nosotros?».',
+'Un día sus hermanos hicieron algo muy malo. Le quitaron su túnica y lo vendieron a unos hombres que iban a Egipto, un país muy lejano. José iba triste, pero no iba solo. ¡Dios iba con él!',
+'En Egipto José pasó cosas difíciles, pero siguió haciendo lo bueno. Un día el rey, que se llamaba faraón, tuvo un sueño que nadie entendía. Dios le ayudó a José a explicarlo: «Va a faltar comida. ¡Hay que guardar trigo!».',
+'El faraón se puso tan contento que hizo a José gobernador de Egipto. José guardó muchísimo trigo. Cuando llegó el hambre, había pan para todos, y la gente venía desde muy lejos a comprar comida.',
+'¿Y quiénes llegaron con hambre? ¡Sus hermanos! José pudo haberse desquitado, pero lloró y los abrazó: «Los perdono. Dios me trajo aquí para salvarles la vida». Y toda la familia volvió a estar junta.'],
+e: 'Dios está contigo en los días difíciles, y te ayuda a perdonar.',
+p: [['¿Qué le regaló su papá a José?', ['Una túnica de colores', 'Un caballo', 'Una corona']], ['¿Qué guardó José en Egipto?', ['Trigo', 'Oro', 'Juguetes']], ['¿Qué hizo José con sus hermanos al final?', ['Los perdonó', 'Los corrió', 'Se escondió de ellos']]],
+h: '¿Alguien te ha hecho sentir mal? ¿Cómo lo podrías perdonar?', o: 'Señor, ayúdame a perdonar y a hacer lo bueno, aunque sea difícil. En el nombre de Jesús, amén.' },
+
+{ id: 'moises', t: 'El bebé en la canasta', c: 'Éxodo 2', k: 2, x: [
+'Había una vez un bebé muy bonito que nació en Egipto. En ese país mandaba un rey malo, que no quería a los bebés del pueblo de Dios. Por eso su mamá lo escondió en casa tres meses, calladitos los dos.',
+'Pero el bebé fue creciendo, ¡y lloraba cada vez más fuerte! Ya no lo podía esconder. Entonces su mamá tomó una canasta y la tapó muy bien por fuera, para que no le entrara ni una gotita de agua.',
+'Con mucho cuidado acostó a su bebé en la canasta y la puso en el río, entre las plantas de la orilla. Su hermana mayor, María, se quedó cerquita, mirando. ¿Qué iba a pasar con su hermanito?',
+'En eso llegó la princesa, la hija del rey, a bañarse en el río. Vio la canasta y mandó traerla. Cuando la abrió, ¡había un bebé llorando! A la princesa se le llenó el corazón de ternura.',
+'María corrió hacia ella y le preguntó: «¿Quiere que busque a una señora que le ayude a criarlo?». «Sí», dijo la princesa. ¿Y a quién crees que trajo María? ¡A su propia mamá!',
+'Así el bebé volvió a los brazos de su mamá, y ella lo cuidó hasta que creció. La princesa le puso Moisés. Cuando fue grande, Dios lo escogió para una misión muy importante: ayudar a su pueblo a ser libre.'],
+e: 'Dios te cuida desde que eres chiquito, y tiene un plan para tu vida.',
+p: [['¿Dónde puso su mamá al bebé Moisés?', ['En una canasta', 'En una cueva', 'En un árbol']], ['¿Quién se quedó cuidándolo a la orilla del río?', ['Su hermana', 'Un soldado', 'El rey']], ['¿Quién encontró al bebé?', ['La princesa', 'Un pescador', 'Noé']]],
+h: 'María cuidó a su hermanito. ¿A quién puedes cuidar tú? ¿Cómo?', o: 'Señor, gracias por mi familia y por cuidarme desde que nací. En el nombre de Jesús, amén.' },
+
+{ id: 'david', t: 'David y el gigante', c: '1 Samuel 17', k: 4, x: [
+'Había una vez un muchacho llamado David. Era el más chico de ocho hermanos y cuidaba las ovejas de su papá. Tocaba el arpa, le cantaba a Dios y era valiente: si venía un oso o un león, él defendía a sus ovejitas.',
+'En ese tiempo había una guerra. Del otro lado estaba Goliat, un gigante altísimo, con casco y armadura. Todos los días gritaba: «¡A ver quién se atreve a pelear conmigo!». Y los soldados temblaban de miedo.',
+'David fue a llevarles comida a sus hermanos y oyó al gigante burlarse de Dios. «Yo voy a pelear con él», le dijo al rey Saúl. «¡Pero si eres muy joven!», dijo el rey. David contestó: «Dios me cuidó del león y del oso. También me va a cuidar hoy».',
+'El rey le prestó su armadura, pero era tan pesada que David no podía ni caminar. Se la quitó, fue al arroyo y escogió cinco piedras lisas. Llevaba su honda, su palo de pastor y mucha confianza en Dios.',
+'Goliat se rió al verlo. Pero David le gritó: «Tú vienes con espada y lanza, ¡y yo vengo en el nombre de Dios!». Puso una piedra en su honda, le dio vueltas y vueltas y… ¡zas! La piedra le pegó en la frente al gigante.',
+'¡Y el gigante cayó! Todos gritaron de alegría. David no ganó por ser grande ni por ser fuerte. Ganó porque Dios estaba con él. Y años después, aquel pastorcito llegó a ser el rey de su pueblo.'],
+e: 'No importa si eres pequeño: con Dios puedes ser valiente.',
+p: [['¿Qué cuidaba David?', ['Ovejas', 'Camellos', 'Gallinas']], ['¿Cuántas piedras escogió en el arroyo?', ['Cinco', 'Dos', 'Diez']], ['¿Por qué ganó David?', ['Porque Dios estaba con él', 'Porque era muy grande', 'Porque tenía una espada']]],
+h: '¿A qué le tienes miedo tú? ¿Se lo contamos juntos a Dios?', o: 'Señor, cuando tenga miedo, ayúdame a ser valiente como David. En el nombre de Jesús, amén.' },
+
+{ id: 'daniel', t: 'Daniel y los leones', c: 'Daniel 6', k: 4, x: [
+'Había una vez un hombre llamado Daniel que amaba mucho a Dios. Todos los días hacía oración tres veces: en la mañana, al mediodía y en la noche. Trabajaba para el rey Darío, y el rey confiaba mucho en él.',
+'Pero otros hombres le tenían envidia. Querían meterlo en problemas y no le encontraban nada malo. Entonces engañaron al rey para que hiciera una ley: «Durante treinta días, nadie puede pedirle nada a nadie, solo al rey».',
+'¿Y qué hizo Daniel? Se fue a su casa, abrió la ventana, se puso de rodillas y le dio gracias a Dios, igual que siempre. No le dio pena ni miedo. Los hombres envidiosos lo vieron y corrieron a acusarlo.',
+'El rey se puso muy triste, porque quería a Daniel, pero ya no podía cambiar la ley. Entonces metieron a Daniel en un foso lleno de leones con hambre. El rey le dijo: «¡Que tu Dios te salve!». Y esa noche no pudo dormir.',
+'Allá en el foso pasó algo maravilloso. Dios mandó a su ángel y les cerró la boca a los leones. No le hicieron ni un rasguño. Los leones se quedaron tranquilitos, como si fueran gatos grandotes.',
+'Muy temprano, el rey corrió al foso y gritó: «¡Daniel! ¿Te pudo salvar tu Dios?». «¡Sí, mi rey! ¡Estoy bien!», contestó. El rey se puso feliz, lo sacó de ahí y mandó decir a todos que el Dios de Daniel es el Dios vivo.'],
+e: 'Podemos hablar con Dios todos los días. Él nos oye y está con nosotros.',
+p: [['¿Cuántas veces al día oraba Daniel?', ['Tres', 'Una', 'Ninguna']], ['¿Qué animales había en el foso?', ['Leones', 'Osos', 'Lobos']], ['¿Quién les cerró la boca a los leones?', ['El ángel de Dios', 'El rey', 'Un soldado']]],
+h: '¿En qué momento del día podemos orar juntos? Escojan uno.', o: 'Señor, gracias porque siempre me escuchas. Cuídame esta noche como cuidaste a Daniel. En el nombre de Jesús, amén.' },
+
+{ id: 'jonas', t: 'Jonás y el gran pez', c: 'Jonás 1', k: 3, x: [
+'Había una vez un hombre llamado Jonás. Un día Dios le dijo: «Jonás, ve a la ciudad de Nínive y diles que dejen de portarse mal». Pero Jonás no quería ir. ¡Esa gente no le caía nada bien!',
+'Entonces hizo algo que no debía: ¡se escapó! Se subió a un barco que iba para el otro lado, muy lejos de Nínive. Bajó hasta el fondo del barco y se quedó dormido. Pensó que Dios no lo iba a encontrar.',
+'Pero Dios mandó un viento muy fuerte. ¡Las olas parecían montañas! Los marineros tenían mucho miedo. Jonás les dijo: «Es por mi culpa, porque desobedecí a Dios. Échenme al mar y se va a calmar». Y así fue.',
+'Jonás se hundía, se hundía… Pero Dios no lo dejó solo. Mandó un pez enorme que, ¡glup!, se lo tragó completito. Ahí adentro, en lo oscuro, estuvo tres días y tres noches. Y Jonás oró: «Perdóname, Señor».',
+'Dios lo escuchó. Le habló al pez, y el pez lo dejó en la playa. Jonás salió todo mojado, ¡pero vivo! Dios le dijo otra vez: «Ve a Nínive». Y esta vez, Jonás sí obedeció.',
+'Jonás llegó a Nínive y dio el mensaje de Dios. ¡Y la gente le creyó! Hasta el rey pidió perdón. Dios los perdonó a todos, porque Dios ama a todas las personas, también a las que no nos caen bien.'],
+e: 'Es mejor obedecer a la primera. Pero si nos equivocamos, Dios nos perdona y nos da otra oportunidad.',
+p: [['¿A qué ciudad mandó Dios a Jonás?', ['A Nínive', 'A Belén', 'A Egipto']], ['¿Quién se tragó a Jonás?', ['Un pez muy grande', 'Un cocodrilo', 'Un león']], ['¿Cuánto tiempo estuvo adentro del pez?', ['Tres días y tres noches', 'Un ratito', 'Un año']]],
+h: '¿Alguna vez no quisiste obedecer? ¿Qué pasó después?', o: 'Señor, perdóname cuando no obedezco. Gracias por darme otra oportunidad. En el nombre de Jesús, amén.' },
+
+{ id: 'nacimiento', t: 'Nace Jesús', c: 'Lucas 2', k: 2, x: [
+'Había una vez una muchacha buena llamada María, que vivía en Nazaret. Un día la visitó un ángel y le dijo: «No tengas miedo, María. Vas a tener un bebé. Se va a llamar Jesús, y va a ser el Salvador».',
+'María iba a casarse con José, un carpintero. Cuando ya casi nacía el bebé, los dos tuvieron que viajar hasta un pueblo llamado Belén. Era un camino largo, largo, y María iba muy cansada.',
+'En Belén había tanta gente que no encontraron cuarto. Se quedaron en un lugar donde comían los animales. Ahí, esa noche, ¡nació Jesús! María lo envolvió en pañales y lo acostó en un pesebre.',
+'Cerca de ahí, unos pastores cuidaban sus ovejas. De pronto el cielo se llenó de luz y un ángel les dijo: «¡No tengan miedo! Les traigo una buena noticia: ¡hoy nació el Salvador!». Y muchos ángeles alababan a Dios.',
+'Los pastores corrieron a Belén. Y ahí estaba el bebé, acostadito en el pesebre, tal como les habían dicho. Se pusieron muy felices. María guardaba todo eso en su corazón.',
+'De regreso, los pastores iban cantando y contándoles a todos lo que habían visto. Y tú también lo puedes contar: Dios nos amó tanto que vino a estar con nosotros. ¡Eso es lo que celebramos!'],
+e: 'Jesús es Dios con nosotros. Él vino porque nos ama.',
+p: [['¿En qué pueblo nació Jesús?', ['En Belén', 'En Nínive', 'En Egipto']], ['¿Dónde acostó María al bebé?', ['En un pesebre', 'En una cuna de oro', 'En una canasta']], ['¿A quiénes les dio la noticia el ángel esa noche?', ['A unos pastores', 'A unos marineros', 'A unos soldados']]],
+h: '¿A quién le puedes contar esta buena noticia?', o: 'Señor Jesús, gracias por venir a estar con nosotros. Mi corazón es tuyo. Amén.' },
+
+{ id: 'oveja', t: 'La ovejita perdida', c: 'Lucas 15', k: 4, x: [
+'Jesús contaba historias muy bonitas, y esta es una de ellas. Había una vez un pastor que tenía cien ovejas. ¡Cien! Las quería mucho a todas. Las llevaba a comer pasto verde y a tomar agua fresquita.',
+'Una tarde se puso a contarlas: noventa y siete, noventa y ocho, noventa y nueve… ¿Y la otra? Contó otra vez. ¡Faltaba una! Una ovejita se había perdido.',
+'La ovejita se había alejado sin darse cuenta. Ahora estaba solita, entre piedras y espinas, y ya casi era de noche. «¡Beee, beee!», lloraba. No sabía cómo regresar.',
+'¿Crees que el pastor dijo: «Al cabo tengo muchas»? ¡No! Dejó a las noventa y nueve y se fue a buscarla. Subió cerros, bajó barrancos y la llamaba. No se iba a rendir hasta encontrarla.',
+'Y de pronto oyó: «¡Beee!». ¡Ahí estaba! El pastor no la regañó. La cargó sobre sus hombros, muy contento, y se la llevó a casa. La ovejita ya no tenía miedo.',
+'Al llegar, llamó a sus amigos y vecinos: «¡Alégrense conmigo! ¡Encontré a mi oveja perdida!». Jesús dijo que así de contento se pone el cielo cuando alguien regresa a Dios.'],
+e: 'Jesús es el buen pastor. Te conoce, te quiere y nunca se cansa de buscarte.',
+p: [['¿Cuántas ovejas tenía el pastor?', ['Cien', 'Diez', 'Tres']], ['¿Qué hizo cuando se perdió una?', ['Fue a buscarla', 'Se fue a dormir', 'Compró otra']], ['¿Cómo se puso cuando la encontró?', ['Muy contento', 'Muy enojado', 'Muy asustado']]],
+h: '¿Cómo te sentirías si te perdieras? ¿Y cuando te encontraran?', o: 'Señor Jesús, gracias por ser mi pastor y por buscarme siempre. Amén.' }
 ];
 
 // ---- pasajes.js
@@ -4443,5 +4738,78 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && S.n) { pinta(true); traer(); } });
 cargaBiblia.then(() => { pinta(); recuerda(); if (S.n) { enlaza(); traer(true); if (S.sil) registra().catch(() => {}); } document.documentElement.dataset.listo = '1'; }); // la revisión de GitHub busca esto: no lo borres
+
+// ---- 7-ninos.js
+// ===================== 7. HISTORIAS PARA NIÑOS =====================
+// Los cuentos están en contenido/ninos.js y los dibujos en contenido/ninos-dibujos.js
+{
+  // ---- Estrellas: se guardan en el celular. S.nin[id] = [leyó, pregunta 1, pregunta 2, pregunta 3]
+  S.nin = S.nin && typeof S.nin === 'object' ? S.nin : {};
+  const deH = id => S.nin[id] || [0, 0, 0, 0], cuenta = id => deH(id).reduce((a, b) => a + b, 0), total = () => NINOS.reduce((a, h) => a + cuenta(h.id), 0), MAX = NINOS.length * 4;
+  const gana = (id, n) => { if (deH(id)[n]) return false; const v = [...deH(id)]; v[n] = 1; S.nin[id] = v; save(); return true; };
+  const NIV = [[0, 'Semillita'], [1, 'Brotecito'], [12, 'Plantita'], [25, 'Arbolito'], [40, 'Árbol con fruto']];
+  const nivel = n => NIV.findLast(x => n >= x[0])[1], sigue = n => NIV.find(x => x[0] > n);
+  const filas = (id, k = '') => `<div class="nes ${k}" role="img" aria-label="${cuenta(id)} de 4 estrellas">${[0, 1, 2, 3].map(i => DIB.estrella(i < cuenta(id))).join('')}</div>`;
+  S.npi = S.npi && typeof S.npi === 'object' ? S.npi : {};   // colores que puso el niño: S.npi[id][número de pieza] = color
+  const PZ = 'path,circle,ellipse,rect';
+  const pintado = h => { const t = document.createElement('div'); t.innerHTML = DIB.svg(h.id, h.k, 'col', 'Dibujo para colorear: ' + esc(h.t)); const z = t.querySelectorAll(PZ); for (const [n, k] of Object.entries(S.npi[h.id] || {})) if (z[n]) z[n].style.fill = k; return t.innerHTML; };
+  let leyendo = '', preg = null, pinc = '#e2574c';
+  const COL = [['#e2574c', 'rojo'], ['#f2994a', 'naranja'], ['#f7d154', 'amarillo'], ['#5fb560', 'verde'], ['#2f6b2a', 'verde oscuro'], ['#8fd0f0', 'celeste'], ['#4a7fd0', 'azul'], ['#8a63b8', 'morado'], ['#f28fb1', 'rosa'], ['#d99b6c', 'piel'], ['#8a5a34', 'café'], ['#4a2c1d', 'café oscuro'], ['#9aa7b5', 'gris'], ['#f3e2bd', 'crema'], ['#333333', 'negro'], ['#ffffff', 'blanco, para borrar']];
+
+  // ---- Pantallas
+  const vNinos = () => { const n = total(), s = sigue(n); return `<h2>Historias para niños</h2><p style="margin-top:6px">Cuentos de la Biblia para leer juntos o antes de dormir.</p>
+    <div class="ntot">${DIB.planta(n)}<div><b>${n}</b> de ${MAX} estrellas<p style="font-weight:700;margin-top:4px">${nivel(n)}</p><div class="ba"><i style="width:${n / MAX * 100}%"></i></div><p style="font-size:15px;margin-top:8px">${s ? `Te ${s[0] - n === 1 ? 'falta 1 estrella' : `faltan ${s[0] - n} estrellas`} para ser ${s[1].toLowerCase()}.` : '¡Juntaste todas las estrellas!'}</p></div></div>
+    <div class="ngr">${NINOS.map((h, i) => `<button data-a="ninoAbre" data-i="${i}"><div class="nlam" style="border-radius:0">${DIB.svg(h.id, h.k, 'q')}</div><span>${esc(h.t)}</span><span class="nes" style="padding:0 10px">${filas(h.id)}</span></button>`).join('')}</div>`; };
+  const vNino = x => { if (leyendo && leyendo !== x) { leyendo = ''; lee(''); } const [i, n] = x.split(':').map(Number), h = NINOS[i], u = h.x.length - 1; return `<div class="nlam">${DIB.svg(h.id, n, '', esc(h.t))}</div><div class="npun" role="img" aria-label="Página ${n + 1} de ${u + 1}">${h.x.map((_, j) => `<i class="${j === n ? 'a' : ''}"></i>`).join('')}</div>${n ? '' : `<h2 style="margin-top:14px">${esc(h.t)}</h2>`}<p class="ntx">${esc(h.x[n])}</p>
+    <div class="fi">${n ? `<button class="b w" data-a="cambia" data-i="nino/${i}:${n - 1}">Atrás</button>` : ''}${n < u ? `<button class="b" data-a="cambia" data-i="nino/${i}:${n + 1}">Seguir</button>` : `<button class="b oro" data-a="ninoFin" data-i="${i}">Terminar el cuento</button>`}</div><div class="fi"><button class="b w pq" data-a="ninoOir" data-i="${x}">Léemelo</button></div>`; };
+  const vNinoFin = i => { if (leyendo) { leyendo = ''; lee(''); } const h = NINOS[i], c = cuenta(h.id), s = NINOS[+i + 1]; return `<h2 style="text-align:center">${c === 4 ? '¡Las cuatro estrellas!' : '¡Muy bien!'}</h2>${filas(h.id, 'g nsale')}${c < 4 ? `<p style="text-align:center">Contesta las preguntas y gana ${4 - c === 1 ? 'la estrella que falta' : `las ${4 - c} que faltan`}.</p>` : ''}<div class="fi"><button class="b" data-a="ninoPreg" data-i="${i}">${c < 4 ? 'Contestar preguntas' : 'Contestar otra vez'}</button><button class="b oro" data-a="ir" data-i="colorea/${i}">Colorear el dibujo</button></div>
+    <div class="ca"><h3>¿Qué aprendimos?</h3><p style="font-size:19px">${esc(h.e)}</p></div><div class="ca"><h3>Para platicar</h3><p>${esc(h.h)}</p></div><div class="ca"><h3>Oración para hoy</h3><p>${esc(h.o)}</p></div>
+    <div class="fi"><button class="b w" data-a="leePasaje" data-i="${esc(h.c)}">Leer ${esc(h.c)} en la Biblia</button></div><div class="fi"><button class="b w" data-a="cambia" data-i="nino/${i}:0">Otra vez</button>${s ? `<button class="b w" data-a="cambia" data-i="nino/${+i + 1}:0">Siguiente: ${esc(s.t)}</button>` : ''}</div>`; };
+  const vNinoPreg = i => { if (!preg || preg.i !== +i) return vNinoFin(i); const h = NINOS[i], [q, o] = h.p[preg.n], ok = preg.ok; return `<p class="s">Pregunta ${preg.n + 1} de ${h.p.length}</p>${filas(h.id)}<h2 style="margin-top:16px">${esc(q)}</h2><div class="op" style="font-size:20px">${preg.o.map(x => `<button data-a="ninoResp" data-i="${esc(x)}"${ok || preg.mal.includes(x) ? ' disabled' : ''} class="${ok && x === o[0] ? 'si' : preg.mal.includes(x) ? 'no' : ''}">${esc(x)}</button>`).join('')}</div><p role="status" style="margin-top:14px;font-weight:700;font-size:19px">${ok ? (preg.nueva ? '¡Muy bien! Ganaste una estrella.' : '¡Muy bien!') : preg.mal.length ? 'Casi. Piénsalo otra vez.' : ''}</p>${ok ? `<div class="fi"><button class="b" data-a="ninoSig">${preg.n + 1 < h.p.length ? 'Siguiente pregunta' : 'Ver mis estrellas'}</button></div>` : ''}`; };
+  const vColorea = i => { const h = NINOS[i]; return `<h2>${esc(h.t)}</h2><p style="margin:4px 0 12px">Escoge un color y toca el dibujo.</p><div class="nlam" id="ncol" style="border:2px solid var(--line)">${pintado(h)}</div><div class="npal">${COL.map(([k, t]) => `<button data-a="ninoCol" data-i="${k}" style="background:${k}" aria-label="${t}" aria-pressed="${k === pinc}"></button>`).join('')}</div>${T || !window.claude ? `<div class="fi"><button class="b oro" data-a="ninoImprime" data-i="${i}">Imprimir para colorear</button></div>` : ''}<div class="fi"><button class="b" data-a="ninoGuarda" data-i="${i}">Guardar mi dibujo</button><button class="b w" data-a="ninoGuarda" data-i="${i}:b">Guardarlo en blanco</button></div><div class="fi"><button class="b w" data-a="ninoLimpia" data-i="${h.id}">Empezar de nuevo</button></div>`; };
+  Object.assign(VISTAS, { ninos: vNinos, nino: vNino, ninofin: vNinoFin, ninopreg: vNinoPreg, colorea: vColorea,
+    historias: () => `<button class="nban" data-a="ir" data-i="ninos"><div class="nlam">${DIB.svg('jonas', 3, 'q')}</div><span><b>Historias para niños</b><span>${NINOS.length} cuentos con dibujos, preguntas y estrellas</span></span></button><div style="height:18px"></div>` + vHistorias() });
+
+  // ---- Pasa el dibujo a imagen PNG. Limpio: sin los colores que puso el niño
+  const aPNG = (i, limpio) => new Promise((ok, mal) => {
+    const h = NINOS[i], caja = document.createElement('div'); caja.innerHTML = limpio ? DIB.svg(h.id, h.k, 'col') : document.querySelector('#ncol svg').outerHTML;
+    const s = caja.firstChild; s.setAttribute('width', 1600); s.setAttribute('height', 1200); s.removeAttribute('class');
+    s.insertAdjacentHTML('afterbegin', '<style>*{stroke-linejoin:round;stroke-linecap:round}path,circle,ellipse,rect{fill:#fff;stroke:#1c1c1c;stroke-width:2.2}.f{stroke:none}.n{fill:#1c1c1c}.l{fill:none}.x{display:none}.gr{stroke-width:3}</style>');
+    const im = new Image(); im.onerror = () => mal(new Error('No se pudo preparar el dibujo.'));
+    im.onload = () => { const c = document.createElement('canvas'); c.width = 1700; c.height = 1420; const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 1700, 1420); x.fillStyle = '#1c1c1c'; x.textAlign = 'center'; x.font = '700 64px Poppins, sans-serif'; x.fillText(h.t, 850, 100); x.drawImage(im, 50, 150, 1600, 1200); x.lineWidth = 5; x.strokeRect(50, 150, 1600, 1200); x.font = '34px sans-serif'; x.fillText(h.c, 850, 1402); ok(c); };
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(s));
+  });
+  const baja = window.claude?.use ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
+
+  // En iPhone se abre el menú de compartir, que trae Imprimir y Guardar imagen; en una computadora se descarga
+  const enWeb = async (c, nombre) => {
+    const b = await (await fetch(c.toDataURL('image/png'))).blob(), f = new File([b], nombre, { type: 'image/png' });
+    if (navigator.canShare?.({ files: [f] })) return navigator.share({ files: [f] }).catch(e => { if (e.name !== 'AbortError') toast('No se pudo abrir el menú. Tócalo otra vez.'); });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = nombre; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); toast('Listo. Busca el dibujo en tus descargas.');
+  };
+  // Las apps instaladas antes reciben las pantallas nuevas solas, pero imprimir y guardar necesitan el APK nuevo
+  const falta = () => pide('Falta actualizar la app', [['z', 'Para imprimir y guardar dibujos, descarga la app otra vez e instálala encima. No borres la que tienes, para que se queden tus estrellas y todo lo demás.', 'txt']], () => { abreFuera(LINK); }, 'Descargar');
+  Object.assign(A, {
+    ninoAbre(i) { ir('nino', i + ':0'); },
+    ninoOir(x) { leyendo = x; const [i, n] = x.split(':'); lee(NINOS[i].x[n].replace(/[«»]/g, '')); },
+    ninoFin(i) { gana(NINOS[i].id, 0); A.cambia('ninofin/' + i); },
+    ninoPreg(i) { preg = { i: +i, n: 0, mal: [], ok: 0, o: revuelve(NINOS[i].p[0][1]) }; A.cambia('ninopreg/' + i); },
+    ninoResp(x) { const h = NINOS[preg.i]; if (x === h.p[preg.n][1][0]) { preg.ok = 1; preg.nueva = gana(h.id, preg.n + 1); } else preg.mal.push(x); pinta(true); },
+    ninoSig() { const h = NINOS[preg.i], n = preg.n + 1; if (n >= h.p.length) return A.cambia('ninofin/' + preg.i); preg = { i: preg.i, n, mal: [], ok: 0, o: revuelve(h.p[n][1]) }; pinta(); },
+    ninoCol(k) { pinc = k; document.querySelectorAll('.npal button').forEach(b => b.setAttribute('aria-pressed', b.dataset.i === k)); },
+    ninoLimpia(id) { delete S.npi[id]; save(); pinta(true); },
+    async ninoGuarda(x) {
+      const [i, b] = x.split(':'), nombre = NINOS[i].id + (b ? '-para-colorear' : '-coloreado') + '.png'; if (T && !T.imagen) return falta();
+      try {
+        const c = await aPNG(i, !!b); if (T) return T.imagen(nombre, c.toDataURL('image/png').split(',')[1]);
+        if (!window.claude) return await enWeb(c, nombre);
+        const s = await Promise.race([baja, new Promise(r => setTimeout(r, 4000, null))]); if (!s) return toast('Aquí no se puede guardar el dibujo.');
+        await s.save({ filename: nombre, data: await new Promise(r => c.toBlob(r, 'image/png')) }); toast('Listo. Busca el dibujo en tus descargas.');
+      } catch (e) { toast('No se guardó el dibujo. Inténtalo otra vez.'); }
+    },
+    async ninoImprime(i) { if (!T) return A.ninoGuarda(i + ':b'); if (!T.imprimir) return falta(); try { T.imprimir(NINOS[i].t, (await aPNG(i, true)).toDataURL('image/png').split(',')[1]); } catch (e) { toast('No se pudo preparar el dibujo. Inténtalo otra vez.'); } }
+  });
+  document.addEventListener('click', e => { const z = e.target.closest('#ncol :is(path,circle,ellipse,rect)'); if (!z) return; const id = NINOS[vista.i].id; z.style.fill = pinc; (S.npi[id] ||= {})[[...document.querySelectorAll('#ncol :is(' + PZ + ')')].indexOf(z)] = pinc; save(); });
+}
 
 </script></body></html>
